@@ -1,6 +1,8 @@
 # Animal Transformation (working folder name): Workbook
 
-**Status:** Stage 3: the magic system (cost and true nature) · **Last session:** 2026-11-29
+**Status:** Stage 3: the magic system · **Your focus:** tightening the magic's limits (why
+not just go giant?), what it does to a human, and its real-world uses · **Last session:**
+2026-11-30
 
 ## The spark
 - **One-sentence pitch (user's words):** _TBD_ ("the core of this idea is that people can
@@ -10,7 +12,9 @@
 - **Colliding second idea:** a myth twisted through generations until it's completely
   different
 - **What this world must never become:** "just a puma swiping at a bear"; Pokémon-style
-  type-chart combat; only fighting
+  type-chart combat; only fighting; transformers enslaved for manual labor ("the dragon
+  blows the storms away and the ox farms the ground"); "life bending battles" from sucking
+  life out of nearby things
 - **Inspirations named:** Wheel of Time, Spirit Animals, *The Strongest Sage with the
   Weakest Crest*, Avatar: The Last Airbender, maybe Attack on Titan. "I don't mind taking
   inspiration from the Wheel of Time but I do want it to have my own ideas."
@@ -20,7 +24,9 @@
   power; decline since the breaking; extinct great animals; a twisted myth.
 - **Character ideas:** low-born protagonist raised in a thieving gang, the Light's champion;
   the emperor as the Dark One's hand.
-- **Plot ideas:** _TBD_ (floated: hunters, resistance, final battle when the Dark One moves)
+- **Plot ideas:** _TBD_ (floated: hunters, resistance, final battle when the Dark One
+  moves; your framing: plot derives from the limitations of power, discovering them, and
+  fighting against the villain)
 
 ## The World (physical setting)
 - **Shape of the land:** _TBD_
@@ -35,31 +41,54 @@
 - **Religion & belief:** _TBD_
 - **Technology level:** _TBD_
 - **Social order, class, taboos:** lower class and nobles; criminal gangs; transformers
-  hunted as evil.
+  hunted as evil. (Reopened as floated [2026-11-30]: fear of anything animal-associated;
+  literate/intellectual professions like scribes, philosophers, scientists prized;
+  physical/animal trades like farming, delivery, trades pushed to low class.)
 - **Economy & trade:** _TBD_
 - **Language & naming:** in the old age, great transformers were called by icons or titles
   rather than regular names.
 
 ## The Magic
-- **Source:** you can use it to transform into any class. Otherwise _TBD_
+- **Source:** something around life; it can be channeled to become other life. The power
+  is to channel life and mold yourself. You can use it to transform into any class.
+  Otherwise _TBD_ (floated: every being has life force and a signature; conducting life
+  force and changing your signature makes you become).
 - **Hard ↔ soft (and why):** _TBD_
-- **Who can use it / how they're found / trained:** _TBD_
+- **Who can use it / how they're found / trained:** only some people; transformers are a
+  class of people. Finding and training _TBD_
 - **What using it feels like:** _TBD_
-- **Powers:** transformation into animals. Classes so far: birds, agile/fast, offensive.
-  Talent = your class; power = how big and powerful an animal you can reach.
-- **Limitations (cannot do):** today's ceiling is around dogs, rarely lions.
-- **Weaknesses (can be exploited):** _TBD_
-- **Costs (what it takes):** _TBD_. Leading candidates floated:
-  - stay in one animal too long and you start becoming it; switching staves it off (29th)
+- **Powers:** fluid transformation into animals (in battle: rapid shifting like puma swipe
+  → kangaroo jump → hawk swoop → turtle flatten). Classes so far: birds, agile/fast,
+  offensive. Talent = your class; power = how big and powerful an animal you can reach.
+- **Limitations (cannot do):** today's ceiling is around dogs, rarely lions. It can't harm
+  or act on other life: you can channel it into yourself, but you can't transform somebody
+  else.
+- **Weaknesses (can be exploited):** _TBD_ (floated: shielding like Wheel of Time).
+- **Costs (what it takes):** _TBD_. Your framing: it's either power spent to transform
+  or slowly forgetting the longer you stay, and both are about not being able to return to
+  human (though on 2026-11-30 you noted you aren't fully in love with the threat of
+  becoming the animal). Candidates floated (none decided):
+  - stay in one animal too long and you start becoming it; switching staves it off
   - turning *back* into a human is what takes power; the real danger is that you forget
-    you were human and that you can transform (29th, later)
+    you were human and that you can transform
+  - fighting against your animal nature causes the forgetting ("the harder you push, the
+    harder it pushes back"); embracing your animal nature / fighting as one lets you retain
+    yourself
+  - standard energy/stamina to transform, or drinking enough power
+  - limits on giant forms (explicitly just ideas, not solved): matching/maintaining giant
+    forms with your own life; physical laws limiting giant creatures; stronger/more
+    human-like animals having stronger wills that make the forgetting worse (vs. the
+    opposite float where stronger transformers retain themselves better)
+- **When someone forgets (decided):** people try their best to bring them back with tethers
+  to their humanity: their favorite things, their favorite people. After a while "it's like
+  a rabid dog, you just have to kill it."
 - **How society treats wielders:** hunted as evil under the emperor.
 - **Side effects:** people take on their animal's traits.
 
 ## History
 | # | Era / event | Why it happened (link to magic or land) | What it left behind |
 |---|---|---|---|
-| 1 | Age of the greats (Age of Legends-style) | _TBD_ | Memory of dragons, bigfoots, serpents; icon-names |
+| 1 | Age of the greats (Age of Legends-style) | _TBD_ (floated: golden age of harmony of life and the natural world) | Memory of dragons, bigfoots, serpents; icon-names |
 | 2 | The breaking: the greatest transformers all die | _TBD_ (floated: the hand's betrayal and deal with the Dark One) | Knowledge lost; the hand is the only great transformer left |
 | 3 | The hand founds the kingdom | Convinces the world transformers are evil | Transformers hunted; "leash them" |
 | 4 | Recent decline | _TBD_ | Power scaling still falling in living memory |
@@ -75,9 +104,12 @@
 ## Important people
 | Who | Role | Tension in the world they embody |
 |---|---|---|
-| Protagonist (unnamed) | Ex-gang orphan who rescues nobles; the Light's champion; will be the most powerful | _TBD_ |
-| The emperor (unnamed) | The only great transformer left after the breaking; possibly the Dark One's hand (in doubt) | _TBD_ |
-| The Dark One (unnamed) | Cosmic villain (in doubt as of 2026-11-29) | _TBD_ |
+| Protagonist (unnamed) | Ex-gang orphan who rescues nobles; the Light's champion; one of the strongest transformers ever; maybe a combination talent; discovers anyone can take any class | _TBD_ |
+| The emperor (unnamed) | Super-powerful transformer who attacks and leashes today's transformers, perhaps to harness their energy; possibly the Dark One's hand, or possibly a collection of turned people rather than one person | _TBD_ |
+| The Dark One (unnamed) | In doubt. Latest float: death itself, feeding on/draining life force through transformers | _TBD_ |
+
+- **What you want from the villain:** not a mindless force; someone who observes something
+  astute about the world. "Ultimately stories are about the villains."
 
 ## Connections
 - Decline since the breaking → today's weak ceiling (dogs, rarely lions).
@@ -101,17 +133,42 @@
 | 2026-11-29 | Old greats were called by icons/titles; today one person is mistaken for a squad | A real squad remembered as one person |
 | 2026-11-29 | Not only fighting; no Pokémon-style type chart; animals needn't be real-world | — |
 | 2026-11-29 | Reopened: "not so sure about the dark one and cosmic world setting anymore" | Keep the cosmic Dark One with the emperor as his hand |
+| 2026-11-29 | Only some people can transform | Everyone can |
+| 2026-11-29 | The forgotten are coaxed back with tethers (favorite things, people); past a point they're killed like a rabid dog | — |
+| 2026-11-29 | The power can't act on other life; you can't transform someone else | Transforming willing humans (ruled out) |
+| 2026-11-29 | The villain must observe something astute about the world | A mindless force |
+| 2026-11-29 | Set aside: how culture reacts / "animal-like" as an insult | — |
+| 2026-11-29 | Focus next on what the power does to a human, and its real-world uses | — |
+| 2026-11-30 | Affirmed fluid rapid-shifting animal transformations as the core battle style (e.g., puma → kangaroo → hawk → turtle) | Zooming out of animal transformation; "life bending battles" from sucking life (rejected as too much) |
+| 2026-11-30 | Avoid transformers enslaved/used for manual labor ("dragon blows storms away, ox farms the ground") | Direct manual-labor use of animal forms |
+| 2026-11-30 | Reopened how culture views animals/humanity as a floated thread (intellectual/literate work prized, physical/animal trades low class; nature vs. humanity) | Keeping cultural reaction set aside (2026-11-29) |
 
 ## Open questions
-**Your four big ones (2026-11-29):** real-world use apart from war · the cost · why
-capture · the true nature of the power.
+**Latest priorities (2026-11-29–30):** why the strongest transformers don't just go straight
+to giant creatures (dragons vs. sea serpents) · what the cost is (and whether you even
+want the threat of becoming the animal) · real-world uses without enslaving transformers ·
+nature of the power (and whether there's another path besides "actually becoming") · other
+myths about lost abilities · how the villain interacts with the power.
 
 Magic
-- [ ] What's the cost? Leading candidate: staying in one form makes you become it, and
-      switching staves it off. Also floated: stamina, an AoT-style energy/regen cost, harder
-      to switch the longer you stay, a fluid power level based on prior forms.
+- [ ] **Why not just become the biggest creature (dragons vs. sea serpents)?** Explicitly
+      unsolved. Floated ideas: matching/maintaining giant forms with your own life;
+      physical laws limiting giant creatures; stronger/more human-like animals having
+      stronger wills that worsen the forgetting (vs. the opposite float where stronger
+      transformers retain themselves better, which removes the cap on power).
+- [ ] **What's the cost — and do you even want the threat of becoming the animal?**
+      (2026-11-30: "not in love with the threat of becoming that animal" because of how
+      culture views them.) Floated candidates: staying in one form makes you become it
+      (switching staves it off); turning back takes power / you forget you're human;
+      fighting your animal nature causes the forgetting ("the harder you push, the harder
+      it pushes back") while harmony/embracing it prevents it; stamina / drinking power;
+      AoT-style energy/regen cost; harder to switch the longer you stay; fluid power level
+      based on prior forms.
+- [ ] **Life force and signatures:** every being has life force and a signature; changing
+      your signature makes you become. Is there another path besides "actually becoming"?
+      Does life conduction also bring vitality/"shining", wound healing, or immortality?
 - [ ] Weaknesses column is empty. How would an enemy who understands transformation beat
-      a transformer?
+      a transformer? (Floated: shielding like Wheel of Time.)
 - [ ] What defines a class: kind of animal, trait, or birth year (zodiac-style)? What other
       classes are there (aquatic floated)?
 - [ ] What does "more power" mean inside a class? (Your question: what does scaling look
@@ -120,47 +177,77 @@ Magic
 - [ ] Is human itself a transformation?
 - [ ] Combination forms: smooth in the old age, grotesque half-and-half today? Do they
       resist the slide into one animal?
-- [ ] Partial and attribute-level transformation (turtle armor with human limbs; chickadee
-      size with hawk attributes): in or out? What rules keep it from getting confusing?
+- [ ] Partial, attribute-level, and half-transformations (turtle armor with human limbs;
+      chickadee size with hawk attributes; acting like the animal for cognitive/physical
+      traits without fully shifting): in or out? Your worries: getting confusing fast, and
+      half-transformations sitting too close to *Spirit Animals*.
 - [ ] Summoning mini animals: part of transformation or a separate power?
-- [ ] Transforming willing humans who can't transform themselves?
+- [x] Transforming willing humans who can't transform themselves? → Ruled out ("you cant
+      transform somebody else", 2026-11-29).
 - [ ] Elemental abilities (dragon fire)?
 - [ ] One shared source misread as many? A broader magic with transformation as one
       aspect? Innate life energy in every animal, with power needed to force yourself from
       one being into another? (You said you're struggling with how the source works.)
 - [ ] If every change takes power, does switching animal to animal still hold off the
       slide, or does it cost too?
-- [ ] Once someone starts forgetting they were human, can anything bring them back?
+- [x] Once someone starts forgetting, can anything bring them back? → Tethers, up to a
+      point; then they're killed (2026-11-29).
+- [ ] Is the cost one thing or two (power spent vs. forgetting)? What tells a fighter, and
+      the reader, how close they are to not coming back?
+- [ ] Does "mold yourself with life" reach beyond animal shapes, into your human body?
+- [ ] What does it mean to be human, then? (your question)
+- [ ] Other animals than ours (electric, heat/fire)? Your worry: too fanciful.
 - [ ] Who can transform at all? How is it found in a child?
 - [ ] What does shifting feel like?
 
 World and history
-- [ ] Why does power itself decline, not just knowledge?
+- [ ] **Real-world uses without manual-labor enslavement:** why transform into an ox
+      instead of leashing/using an ox (even in an age of harmony)? Floated alternative:
+      stored life essence (*ter'angreal*-like items) for inventions, flying on your own,
+      easier farming. (Earlier float: flyers for messages, aquatic for ships, agile for
+      land.)
+- [ ] **Nature vs. humanity & class (reopened 2026-11-30):** was the Age of Legends a
+      golden age of harmony with life/nature, and did the villain's drain make the world
+      dimmer and turn society against anything animal-associated (prizing scribes,
+      literacy, philosophers, scientists; pushing farming, delivery, trades to low class)?
+- [ ] Why does power itself decline, not just knowledge? Your candidates: death/villain
+      draining life essence; people channeling less; the strongest systematically killed so
+      the genes thinned out. If it's a drain, why is the protagonist so strong? What would
+      a sudden power spike imply?
+- [ ] Is strength inherited (AoT's Paradis, X-Men)? What does that imply for the
+      resistance?
+- [ ] Other myths about lost abilities. Also: is the squad myth about one person with every
+      class, or about combination forms, or both? (You described it both ways.)
 - [ ] Time scale: how long since the breaking? Does the hand live ~1000 years, and what
-      keeps him alive?
+      keeps him alive? (Floated 2026-11-30: human villains take in life force to stay alive
+      forever.)
 - [ ] The origin of the breaking: the hand's betrayal of the group/trio and deal with the
       Dark One?
 - [ ] Cumulative power: can you feed on defeated transformers? Is that why he betrayed
       them?
 - [ ] How did the knowledge get corrupted and passed down, beyond the icon-name myth?
-- [ ] What is transformation used for day to day (floated: flyers for messages, aquatic
-      for ships, agile for land)?
 - [ ] The cataclysm: why did the great animals die out with it?
-- [ ] Civilization: what does it believe a human *is*? Does it prize human thinking above
-      all and use "animal-like" as an insult (floated)? What norms, ideals and traditions
-      follow?
-- [ ] Keep or drop the cosmic Dark One? If dropped, what drives the emperor and the
-      breaking?
+- [ ] Keep or drop the cosmic Dark One? Latest float: the Dark One is death, feeding on
+      life through each transformer like a straw. If dropped, what drives the emperor and
+      the breaking?
+- [ ] Why would the emperor follow death? What does he get? What astute, true thing has he
+      noticed about the world?
+- [ ] **Villains' blind spot (your question, 2026-11-30):** if harmony is the key to the
+      power, what might villains who treat life as something to exploit not do well?
+- [ ] Is the emperor one person, or a collection of turned people? Either way, where's the
+      battle?
 
 The hunted and the plot
 - [ ] Why capture transformers rather than kill them? What's done to them?
-- [ ] A hunting force? An underground resistance?
+- [ ] A hunting force? An underground resistance (floated 2026-11-30: holding the forgotten
+      knowledge of embracing your animals and fighting as one)?
 - [ ] What does the emperor/Dark One want, in one sentence? Why attack his own kingdom?
 - [ ] Protagonist: class and power? Does he transform into in-between forms? What did he
       use to save the nobles? What drags him out of wanting to be left alone? How does he
       figure it all out?
-- [ ] Derivative check: the stack is close to Wheel of Time, and feeding on others' power
-      sits close to Mistborn's Hemalurgy. Homage, or push away?
+- [ ] Derivative check: the stack is close to Wheel of Time (and *ter'angreal*/shielding
+      add to that), half-transformations sit close to *Spirit Animals*, and feeding on
+      others' power sits close to Mistborn's Hemalurgy. Homage, or push away?
 
 ## Parked ideas
 - Animal deities as the source (your concern: too close to a book you read).
