@@ -1,6 +1,6 @@
 # Sanderson's worldbuilding principles, as a coaching reference
 
-Claude uses this file to explain the craft and to analyze the user's ideas. Each principle
+The assistant uses this file to explain the craft and to analyze the user's ideas. Each principle
 has a **coaching move**, which is a way to raise it as a question, never as a fix.
 
 Where a principle comes from Sanderson's published lecture notes, the source is cited at

@@ -1,10 +1,10 @@
 # Workbook template
 
-Copy this into `<world>/workbook.md` at Stage 0. Claude keeps the workbook up to date but
+Copy this into `<world>/workbook.md` at Stage 0. The assistant keeps the workbook up to date but
 **only records what the user decided**, in their words where possible. Anything the user
 hasn't decided stays as `_TBD_` or goes under Open questions. Never fill a blank on the
-user's behalf. If the user explicitly asked Claude to generate something and confirmed it,
-tag it `[Claude-generated]`.
+user's behalf. If the user explicitly asked the assistant to generate something and confirmed it,
+tag it `[AI-generated]`.
 
 ```markdown
 # <World name>: Workbook

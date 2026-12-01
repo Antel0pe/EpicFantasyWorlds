@@ -1,6 +1,6 @@
 # Final write-up format (`<world>/final.md`)
 
-The user writes this. Claude shares the format, then reviews drafts against it.
+The user writes this. The assistant shares the format, then reviews drafts against it.
 
 **Length:** about 1,800-2,700 words, 8-12 minutes at ~225 words per minute. Section budgets
 are guides, not rules.
@@ -38,7 +38,7 @@ history. Connections, not a summary.
 The tensions in the present that stories could grow out of.
 ```
 
-## Review checklist (Claude, on each draft)
+## Review checklist (on each draft)
 - Word count, total and per section, against the budgets.
 - The difference is clear by the end of the first paragraph.
 - All four required sections are present and in order.

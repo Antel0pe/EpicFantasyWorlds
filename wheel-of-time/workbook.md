@@ -2,7 +2,7 @@
 
 > **Example.** This shows what a fully developed workbook looks like, filled in from the
 > published Wheel of Time. In a real world folder every entry is the author's own decision.
-> Claude only records them, and the decisions log shows the questions that prompted them.
+> The assistant only records them, and the decisions log shows the questions that prompted them.
 
 **Status:** Stage 6: final write-up done · **Last session:** 2026-11-28
 
