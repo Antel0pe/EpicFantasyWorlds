@@ -1,8 +1,8 @@
 # Animal Transformation (working folder name): Workbook
 
-**Status:** Stage 3: the magic system · **Your focus:** tightening the magic's limits (why
-not just go giant?), what it does to a human, and its real-world uses · **Last session:**
-2026-11-30
+**Status:** Stage 3: the magic system · **Your focus:** transformer powers' costs, flaws,
+weaknesses, and limitations — especially why combat doesn't collapse into a solved meta ·
+**Last session:** 2026-12-01
 
 ## The spark
 - **One-sentence pitch (user's words):** _TBD_ ("the core of this idea is that people can
@@ -12,9 +12,11 @@ not just go giant?), what it does to a human, and its real-world uses · **Last 
 - **Colliding second idea:** a myth twisted through generations until it's completely
   different
 - **What this world must never become:** "just a puma swiping at a bear"; Pokémon-style
-  type-chart combat; only fighting; transformers enslaved for manual labor ("the dragon
-  blows the storms away and the ox farms the ground"); "life bending battles" from sucking
-  life out of nearby things
+  type-chart combat; a solved-meta stance system where everyone defaults to the same
+  optimal animal per role (speed → dragonfly, power → bear, tank → hippo); only fighting;
+  transformers enslaved for manual labor ("the dragon blows the storms away and the ox
+  farms the ground"); "life bending battles" (stealing someone's life force or forcing
+  transformations on others)
 - **Inspirations named:** Wheel of Time, Spirit Animals, *The Strongest Sage with the
   Weakest Crest*, Avatar: The Last Airbender, maybe Attack on Titan. "I don't mind taking
   inspiration from the Wheel of Time but I do want it to have my own ideas."
@@ -57,12 +59,13 @@ not just go giant?), what it does to a human, and its real-world uses · **Last 
 - **Who can use it / how they're found / trained:** only some people; transformers are a
   class of people. Finding and training _TBD_
 - **What using it feels like:** _TBD_
-- **Powers:** fluid transformation into animals (in battle: rapid shifting like puma swipe
-  → kangaroo jump → hawk swoop → turtle flatten). Classes so far: birds, agile/fast,
-  offensive. Talent = your class; power = how big and powerful an animal you can reach.
-- **Limitations (cannot do):** today's ceiling is around dogs, rarely lions. It can't harm
-  or act on other life: you can channel it into yourself, but you can't transform somebody
-  else.
+- **Powers:** fluid transformation into animals (in battle: rapid shifting like rhino →
+  antelope → turtle / bluejay → woodpecker / dragonfly → hawk → bear → hippo). Classes so
+  far: birds, agile/fast, offensive. Talent = your class; power = how big and powerful an
+  animal you can reach.
+- **Limitations (cannot do):** today's ceiling is around dogs, rarely lions. Unable to
+  bend someone else's life force, force transformations on them, or steal life force in
+  combat — you can only channel it into yourself.
 - **Weaknesses (can be exploited):** _TBD_ (floated: shielding like Wheel of Time).
 - **Costs (what it takes):** _TBD_. Your framing: it's either power spent to transform
   or slowly forgetting the longer you stay, and both are about not being able to return to
@@ -142,15 +145,24 @@ not just go giant?), what it does to a human, and its real-world uses · **Last 
 | 2026-11-30 | Affirmed fluid rapid-shifting animal transformations as the core battle style (e.g., puma → kangaroo → hawk → turtle) | Zooming out of animal transformation; "life bending battles" from sucking life (rejected as too much) |
 | 2026-11-30 | Avoid transformers enslaved/used for manual labor ("dragon blows storms away, ox farms the ground") | Direct manual-labor use of animal forms |
 | 2026-11-30 | Reopened how culture views animals/humanity as a floated thread (intellectual/literate work prized, physical/animal trades low class; nature vs. humanity) | Keeping cultural reaction set aside (2026-11-29) |
+| 2026-12-01 | Avoid a solved-meta stance-based combat system where every fighter defaults to the same optimal animal per role (dragonfly for speed, bear for power, hippo for tank); reaffirmed no forcing transformations or stealing life force in battle | Open-menu optimal-stance switching |
+| 2026-12-01 | Ruled out "true name" giving ultimate power over someone; leaning away from transformers originally being animals; leaning toward nothing outside yourself being able to change your own signature | True-name control; external triggers acting on your signature; animals-to-humans origin |
 
 ## Open questions
-**Latest priorities (2026-11-29–30):** why the strongest transformers don't just go straight
-to giant creatures (dragons vs. sea serpents) · what the cost is (and whether you even
-want the threat of becoming the animal) · real-world uses without enslaving transformers ·
-nature of the power (and whether there's another path besides "actually becoming") · other
-myths about lost abilities · how the villain interacts with the power.
+**Latest priorities (2026-11-29–12-01):** costs, flaws, weaknesses, and limitations of
+transformation · why combat doesn't collapse into a solved meta (always bear/dragonfly/hippo)
+or straight to giant creatures (dragons vs. sea serpents) · whether to add made-up /
+elemental animals · real-world uses without enslaving transformers · nature of the power ·
+how the villain interacts with the power.
 
 Magic
+- [ ] **Why isn't there an established combat meta (always bear for power, dragonfly for
+      speed, hippo for tank)?** In the rhino→antelope→turtle / bluejay→woodpecker→bear
+      sequence, both fighters shift freely across every class with no friction — which
+      also sits in tension with the earlier class/talent split. What stops every fight
+      from converging on the same optimal animals? (Floated 2026-12-01: being stronger in
+      certain types feels well-explored; alternatively, having to deeply know and
+      understand a creature's signature — like a familiar — to transform into it.)
 - [ ] **Why not just become the biggest creature (dragons vs. sea serpents)?** Explicitly
       unsolved. Floated ideas: matching/maintaining giant forms with your own life;
       physical laws limiting giant creatures; stronger/more human-like animals having
@@ -164,9 +176,35 @@ Magic
       it pushes back") while harmony/embracing it prevents it; stamina / drinking power;
       AoT-style energy/regen cost; harder to switch the longer you stay; fluid power level
       based on prior forms.
-- [ ] **Life force and signatures:** every being has life force and a signature; changing
-      your signature makes you become. Is there another path besides "actually becoming"?
-      Does life conduction also bring vitality/"shining", wound healing, or immortality?
+- [ ] **Life force and signatures:** every living thing has a container of life essence
+      with a signature — deeper than genes, expressing traits, mannerisms, instincts, and
+      in plants their color/growth/shape (2026-12-01).
+      - *Sensory walkthrough drafted (2026-12-01):* pulling in the life source, seeing
+        your signature's twists and curls (anger, jokes, height, muscles, thoughts,
+        dreams), and molding them into an owl's (dreams of mice, hearing rustles in the
+        grass, wide eyes, claws, wings).
+      - **Where does your original human signature go when you shift?** (And if you fully
+        switch, why doesn't the owl immediately fly off for mice?) Floated candidates:
+        (1) keep a small piece of humanity / an imperfect owl signature so the human switch
+        stays; (2) store your original signature somewhere; (3) remember it to rebuild
+        yourself; (4) homeostasis pulling you back to baseline; (5) an external trigger
+        (leaning against — prefers nothing outside yourself able to change your
+        signature).
+      - **Human self-editing:** if you can mold your own signature, can you become any
+        kind of human (extremely funny, very angry, taller, looking like someone else)?
+      - **Instinct bleed as a Weakness:** if someone turns into a mouse next to an owl, do
+        they actually feel the mouse's fear?
+      - Must you know and understand a creature's signature (familiar-like) to become it?
+      - Power = dexterity (how finely you edit) vs. scope (how much you edit)?
+      - Is there another path besides "actually becoming"? Does life conduction also bring
+        vitality/"shining", wound healing, or immortality?
+- [ ] **Origin of species (floated 2026-12-01):** humans were the only species and willed
+      other animals into being, so all animals descend from human transformers. (The
+      animals-to-humans alternative was parked — "probably not keen.") What would this
+      mean for the forgetting?
+- [ ] **Lingering residue / madness (floated 2026-12-01):** when you shift back, keeping
+      some of the animal (e.g. wolf) with you and struggling as a human — werewolf-like
+      stories, or succumbing to a specific class of madness.
 - [ ] Weaknesses column is empty. How would an enemy who understands transformation beat
       a transformer? (Floated: shielding like Wheel of Time.)
 - [ ] What defines a class: kind of animal, trait, or birth year (zodiac-style)? What other
@@ -196,7 +234,9 @@ Magic
       the reader, how close they are to not coming back?
 - [ ] Does "mold yourself with life" reach beyond animal shapes, into your human body?
 - [ ] What does it mean to be human, then? (your question)
-- [ ] Other animals than ours (electric, heat/fire)? Your worry: too fanciful.
+- [ ] Made-up / non-Earth animals (zap electricity, generate heat/fire, mole-badgers for
+      moving ground): would that pull the system toward elemental powers? Your worry:
+      getting too lost / too fanciful.
 - [ ] Who can transform at all? How is it found in a child?
 - [ ] What does shifting feel like?
 
@@ -246,8 +286,12 @@ The hunted and the plot
       use to save the nobles? What drags him out of wanting to be left alone? How does he
       figure it all out?
 - [ ] Derivative check: the stack is close to Wheel of Time (and *ter'angreal*/shielding
-      add to that), half-transformations sit close to *Spirit Animals*, and feeding on
-      others' power sits close to Mistborn's Hemalurgy. Homage, or push away?
+      add to that), half-transformations sit close to *Spirit Animals*, feeding on
+      others' power sits close to Mistborn's Hemalurgy, elemental/ground-moving
+      mole-badgers sit close to *Avatar: The Last Airbender*, and true names giving power
+      over someone sits close to Le Guin's *Earthsea*. Homage, or push away?
 
 ## Parked ideas
 - Animal deities as the source (your concern: too close to a book you read).
+- "True name" giving ultimate power over someone (ruled out 2026-12-01).
+- Transformers originally being non-human animals (probably not keen, 2026-12-01).
