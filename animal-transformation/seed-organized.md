@@ -1,14 +1,35 @@
 # Seed: organized
 
-> Your brainstorms from `seed.md` (2026-11-28 through 2026-12-01), sorted by topic so
+> Your brainstorms from `seed.md` (2026-11-28 through 2026-12-02), sorted by topic so
 > they're easier to read. Nothing new has been added. Where you floated more than one
 > option, all of them are listed. Questions you asked yourself are kept as questions.
 > "Decided" = you stated it plainly. "Floated" = you raised it as a possibility.
 > Dates show which brainstorm an item came from: [28], [29], [29b] (later on the 29th),
 > [29c] (third brainstorm on the 29th), [30] (earlier conversation on the 30th), [01]
-> (2026-12-01), [01b] (later on 2026-12-01), or [01c] (third brainstorm on 2026-12-01).
+> (2026-12-01), [01b] (later on 2026-12-01), [01c] (third brainstorm on 2026-12-01), [02]
+> (2026-12-02), [02b] (later on 2026-12-02), or [02c] (third brainstorm on 2026-12-02).
 
-## Your focus right now [29c, 30, 01]
+## Your focus right now [29c, 30, 01, 02b, 02c]
+- [02b] Boiled the core magic-system gaps down to three things you don't like yet about the
+  animal-transformation power:
+  1. **Use outside of combat** — what is the real-world use?
+  2. **Fluid combat without a solved meta** — what enables fluid combat rather than
+     everyone defaulting to the same meta animals? (Refined [02c]: some standardization
+     like Aes Sedai weaves / army tactics is natural and not bad, as long as there's an
+     incentive to change and keep transformation fluid.)
+  3. **Concrete costs and limitations** — what concrete costs and limits make
+     transformation interesting?
+- [02c] **Important reminder:** floated ideas you haven't locked in are just exploratory
+  ideas, not things you're in love with (including forgetting humanity, instinct bleed,
+  energy/maintenance cost, and studying creature signatures).
+- [02c] **Your criteria for the higher-order limitation:**
+  1. Has an interesting, new spin (not a straightforward mana/stamina bar; more
+     fantasy-feeling than Mistborn's physical push-pull mechanics).
+  2. Fun and interesting to read/imagine *inside* a fight — shouldn't annoy you or pull
+     you out of the action (like fighting off mouse distractions).
+  3. Flows naturally from what transforming / channeling life force *actually means*.
+  4. Still applies even to the strongest protagonist (who has the fewest extra
+     restrictions, like Rand in *Wheel of Time*).
 - [01] Wants to focus on transformer powers' **costs, flaws, weaknesses, and limitations**
   and what the ideal fight sequence looks like without collapsing into a solved-meta stance
   system.
@@ -68,6 +89,10 @@
   signature (how finely you can edit it) vs. *how much* you are able to edit.
 - **Doubt [01b]:** being stronger in certain transformations or types of animals feels like
   a well-explored trope.
+- **Note / pushed back on [02c]:** dividing classes into combat / aerial / naval
+  ("army, naval, air force kind of thing") doesn't feel very interesting and isn't the
+  direction you want to go. Also noted the class restriction originally existed backwards
+  so that the protagonist having access to *all* classes would feel special.
 - **Questions you raised [29]:**
   - What other classes might there be?
   - Should classes be based on traits (like agility) or on kinds of animal (like bears)?
@@ -123,6 +148,8 @@
 - **Decided [29c, reaffirmed 01]:** it can't harm or act on other life. You can channel it
   into yourself, but you can't bend someone else's life force or force transformations on
   them.
+- **Floated, unsure [02]:** maybe you can bend other things if they are willing — sparking
+  life in another thing and guiding it, short of controlling other people.
 - **Your worry / pushed back on [30, 01]:** "life bending" is interesting but scary —
   sucking or stealing someone's life force feels like too much, because it leads to "life
   bending battles" rather than transformation fighting.
@@ -163,6 +190,11 @@
 - **Floated [30]:** a store of life essence (basically a *ter'angreal*) that transformers
   can use / harness for inventions and wondrous things like flying on their own or farming
   land easier.
+- **Floated, unsure [02]:** sparking life into inanimate objects and guiding them — e.g.
+  animating shovels to dig, having a water cup go to the water bucket and come back, or
+  animating cannons and arrow volleys in battle (short of controlling other people).
+  - **Your worries [02]:** opens the world a lot; animating weapons basically just becomes
+    telekinesis; animating cups/objects around you might feel "a little too fantasy esque."
 
 ## Uses beyond war
 - **Decided (what to avoid) [30]:** avoid "the dragon blows the storms away and the ox
@@ -171,6 +203,9 @@
 - **Floated [30]:** harnessing the power for inventions and storing life essence (like
   *ter'angreal*) so people can do wondrous things like flying on their own or farming land
   easier.
+- **Floated, unsure [02]:** animating tools and everyday objects with life essence (shovels
+  digging, a water cup fetching water from a bucket) — fun, though you worry it becomes
+  telekinesis in battle (cannons, arrow volleys) and may feel too fantasy-esque.
 - **Questions you raised [29, 30]:**
   - What's the real use of transformation apart from fighting? ("for some reason i really
     wish there was one" [29c])
@@ -200,6 +235,27 @@
 ## The cost and limits on big forms
 - **Decided [28]:** people take on their animal's characteristics (birds free and happy,
   agile quick and sometimes reckless).
+- **Decided [02c] (central assumption & sensory feel):** **you retain your human thinking**
+  when transformed — the joy is feeling your face flatten, body shrink, arms lengthen with
+  feathers, legs grow claws, launching into the air and *knowing as a human* that you've
+  escaped gravity to soar with sharp sight and hearing.
+- **Not in love with / critiqued [30, 02c]:**
+  - *Forgetting humanity / resisting animal distraction:* sounds new/interesting in concept,
+    but plays poorly in combat — fighting to stay focused ("wait there's a mouse, no I have
+    to focus") pulls you out of the fight and reduces combat to resisting forgetting.
+  - *Energy / stamina / mana bar:* too straightforward, lacks an interesting spin.
+  - *Studying a creature's signature:* reduces to studying, so the strongest just study
+    everything fast — not very interesting.
+  - *Mistborn-style physics limits:* feels too physical/real; you want something more
+    fantasy-related.
+- **New floats [02c]:**
+  - *Keep one part human* (like Percy Jackson's River Styx anchor) — e.g., head stays human
+    (*your critique:* would end up grotesque).
+  - *Same limb count* — two arms and two legs means only forms with two arms and two legs.
+  - *Sub-limitation (not the main higher-order one):* wounds sustained in animal form carry
+    over to your human form.
+  - *Emotional / cognitive lens without losing human thought:* e.g., as an owl you still
+    think like a human, but think more deeply and are less willing to act.
 - **Doubt [30]:** not in love with the threat of becoming the animal — sounds cool, but
   uneasy about its implications and what it means for how culture views them.
 - **Floated [28]:** people have forgotten how to keep themselves separate from their
@@ -273,6 +329,12 @@
   - collapsing into a predictable stance-based meta where everyone defaults to the same
     optimal animal for each role (dragonfly for speed, bear for power, hippo for tank) so
     things always happen the same way [01].
+- **Refined [02c]:** some standardization in fighting/armies (like Aes Sedai learning
+  standard weaves for tactics and coordination) is natural and fine; what you want is an
+  **incentive to change** so combat stays fluid.
+- **Decided [02c]:** the protagonist is a Rand-style master of the craft with the fewest
+  limitations and everything at his disposal (still beatable), and villains must be at an
+  equal power level so fights stay challenging and fun.
 - **Floated [29]:** a stance-based system where you must keep transforming and avoid
   staying in one form too long (tied to the cost above).
 - **Floated [30]:** shielding mechanics like Wheel of Time.

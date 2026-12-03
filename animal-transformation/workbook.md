@@ -1,8 +1,9 @@
 # Animal Transformation (working folder name): Workbook
 
-**Status:** Stage 3: the magic system · **Your focus:** transformer powers' costs, flaws,
-weaknesses, and limitations — especially why combat doesn't collapse into a solved meta ·
-**Last session:** 2026-12-01
+**Status:** Stage 3: the magic system · **Your focus:** three core gaps in animal
+transformation — (1) use outside of combat, (2) what enables fluid combat instead of a
+solved meta of the same animals, and (3) concrete costs and limitations that make it
+interesting · **Last session:** 2026-12-02
 
 ## The spark
 - **One-sentence pitch (user's words):** _TBD_ ("the core of this idea is that people can
@@ -12,11 +13,12 @@ weaknesses, and limitations — especially why combat doesn't collapse into a so
 - **Colliding second idea:** a myth twisted through generations until it's completely
   different
 - **What this world must never become:** "just a puma swiping at a bear"; Pokémon-style
-  type-chart combat; a solved-meta stance system where everyone defaults to the same
-  optimal animal per role (speed → dragonfly, power → bear, tank → hippo); only fighting;
-  transformers enslaved for manual labor ("the dragon blows the storms away and the ox
-  farms the ground"); "life bending battles" (stealing someone's life force or forcing
-  transformations on others)
+  type-chart combat; a solved-meta stance system with no incentive to shift fluidly; an
+  army/navy/air-force class division; only fighting; transformers enslaved for manual labor
+  ("the dragon blows the storms away and the ox farms the ground"); "life bending battles"
+  (stealing someone's life force or forcing transformations on others); a generic mana/stamina
+  bar; Mistborn-style overly physical limits; fights interrupted by resisting animal
+  distractions ("wait, there's a mouse"); grotesque half-human-head transformations.
 - **Inspirations named:** Wheel of Time, Spirit Animals, *The Strongest Sage with the
   Weakest Crest*, Avatar: The Last Airbender, maybe Attack on Titan. "I don't mind taking
   inspiration from the Wheel of Time but I do want it to have my own ideas."
@@ -58,30 +60,36 @@ weaknesses, and limitations — especially why combat doesn't collapse into a so
 - **Hard ↔ soft (and why):** _TBD_
 - **Who can use it / how they're found / trained:** only some people; transformers are a
   class of people. Finding and training _TBD_
-- **What using it feels like:** _TBD_
+- **What using it feels like:** **central assumption:** you retain your human thinking
+  while transformed (the joy is knowing gravity as a human, then feeling your face flatten,
+  body shrink, arms lengthen with feathers, legs grow claws, launching into the air to soar
+  with enhanced sight and hearing).
 - **Powers:** fluid transformation into animals (in battle: rapid shifting like rhino →
-  antelope → turtle / bluejay → woodpecker / dragonfly → hawk → bear → hippo). Classes so
-  far: birds, agile/fast, offensive. Talent = your class; power = how big and powerful an
-  animal you can reach.
+  antelope → turtle / bluejay → woodpecker / dragonfly → hawk → bear → hippo). Some army /
+  tactical standardization (like Aes Sedai weaves) is natural, provided there is an
+  incentive to shift fluidly. Classes so far: birds, agile/fast, offensive (though an
+  army/navy/air-force split is not wanted). Talent = your class; power = how big and
+  powerful an animal you can reach. Protagonist is a Rand-style master with access to all
+  classes and the fewest extra limitations (villains match his level).
 - **Limitations (cannot do):** today's ceiling is around dogs, rarely lions. Unable to
   bend someone else's life force, force transformations on them, or steal life force in
   combat — you can only channel it into yourself.
-- **Weaknesses (can be exploited):** _TBD_ (floated: shielding like Wheel of Time).
-- **Costs (what it takes):** _TBD_. Your framing: it's either power spent to transform
-  or slowly forgetting the longer you stay, and both are about not being able to return to
-  human (though on 2026-11-30 you noted you aren't fully in love with the threat of
-  becoming the animal). Candidates floated (none decided):
-  - stay in one animal too long and you start becoming it; switching staves it off
-  - turning *back* into a human is what takes power; the real danger is that you forget
-    you were human and that you can transform
-  - fighting against your animal nature causes the forgetting ("the harder you push, the
-    harder it pushes back"); embracing your animal nature / fighting as one lets you retain
-    yourself
-  - standard energy/stamina to transform, or drinking enough power
-  - limits on giant forms (explicitly just ideas, not solved): matching/maintaining giant
-    forms with your own life; physical laws limiting giant creatures; stronger/more
-    human-like animals having stronger wills that make the forgetting worse (vs. the
-    opposite float where stronger transformers retain themselves better)
+  - *Higher-order limitation: _TBD_.* **Your criteria (2026-12-02):** (1) has a fresh,
+    fantasy-feeling spin (not a mana/stamina bar, not Mistborn-style physics); (2) fun and
+    interesting to experience in combat without pulling you out of the fight; (3) flows
+    naturally from what channeling life force / transforming *is*; (4) still applies even
+    to a Rand-level master.
+- **Weaknesses (can be exploited):** _TBD_ (floated: shielding like Wheel of Time; sub-limitation
+  float: wounds sustained in animal form carry over to your human form).
+- **Costs (what it takes):** _TBD_. None of the earlier floats (forgetting humanity /
+  resisting animal distraction in combat, stamina/energy/maintenance bar, studying
+  creature signatures) are locked in — you're not in love with them. New exploratory floats
+  (2026-12-02, none decided):
+  - emotional / cognitive lens that shapes *how* you think without erasing human thought
+    (e.g., as an owl you think more deeply, but are less willing to act)
+  - keeping one part human (River Styx anchor; human head rejected as grotesque)
+  - matching limb count (two arms, two legs → only four-limbed forms)
+  - sub-limitation: wounds in animal form carry over to your human body
 - **When someone forgets (decided):** people try their best to bring them back with tethers
   to their humanity: their favorite things, their favorite people. After a while "it's like
   a rabid dog, you just have to kill it."
@@ -147,6 +155,10 @@ weaknesses, and limitations — especially why combat doesn't collapse into a so
 | 2026-11-30 | Reopened how culture views animals/humanity as a floated thread (intellectual/literate work prized, physical/animal trades low class; nature vs. humanity) | Keeping cultural reaction set aside (2026-11-29) |
 | 2026-12-01 | Avoid a solved-meta stance-based combat system where every fighter defaults to the same optimal animal per role (dragonfly for speed, bear for power, hippo for tank); reaffirmed no forcing transformations or stealing life force in battle | Open-menu optimal-stance switching |
 | 2026-12-01 | Ruled out "true name" giving ultimate power over someone; leaning away from transformers originally being animals; leaning toward nothing outside yourself being able to change your own signature | True-name control; external triggers acting on your signature; animals-to-humans origin |
+| 2026-12-02 | Central assumption: you retain your human thinking while transformed | Fully becoming the animal mind / losing focus to animal distractions in combat |
+| 2026-12-02 | Protagonist is a Rand-style master with the fewest extra restrictions (access to all classes, still beatable by equal-level villains) | Keeping protagonist boxed into a narrow class |
+| 2026-12-02 | Higher-order limitation criteria: (1) fresh, fantasy-feeling spin, (2) fun inside combat without breaking flow, (3) flows naturally from what transforming/life force is, (4) still applies to the strongest | Straightforward mana/stamina bar; Mistborn-style hard physics; studying signatures; fighting off animal distractions |
+| 2026-12-02 | Some tactical standardization (like Aes Sedai weaves) is fine as long as there's an incentive to shift fluidly; no army/navy/air-force class split | Rigid military-branch classes |
 
 ## Open questions
 **Latest priorities (2026-11-29–12-01):** costs, flaws, weaknesses, and limitations of
@@ -242,10 +254,16 @@ Magic
 
 World and history
 - [ ] **Real-world uses without manual-labor enslavement:** why transform into an ox
-      instead of leashing/using an ox (even in an age of harmony)? Floated alternative:
-      stored life essence (*ter'angreal*-like items) for inventions, flying on your own,
-      easier farming. (Earlier float: flyers for messages, aquatic for ships, agile for
-      land.)
+      instead of leashing/using an ox (even in an age of harmony)? Floated alternatives:
+      - stored life essence (*ter'angreal*-like items) for inventions, flying on your own,
+        easier farming [2026-11-30]
+      - sparking life into inanimate objects / bending willing things (short of controlling
+        other people) — e.g. animating shovels to dig or a water cup fetching water from a
+        bucket [2026-12-02]. Your own doubts: opens the world wide (animating cannons and
+        arrow volleys basically becomes telekinesis), and may feel "a little too fantasy
+        esque." Also sits in tension with the earlier rule that life essence can only be
+        channeled into yourself.
+      - earlier float: flyers for messages, aquatic for ships, agile for land [2026-11-29].
 - [ ] **Nature vs. humanity & class (reopened 2026-11-30):** was the Age of Legends a
       golden age of harmony with life/nature, and did the villain's drain make the world
       dimmer and turn society against anything animal-associated (prizing scribes,
@@ -288,8 +306,10 @@ The hunted and the plot
 - [ ] Derivative check: the stack is close to Wheel of Time (and *ter'angreal*/shielding
       add to that), half-transformations sit close to *Spirit Animals*, feeding on
       others' power sits close to Mistborn's Hemalurgy, elemental/ground-moving
-      mole-badgers sit close to *Avatar: The Last Airbender*, and true names giving power
-      over someone sits close to Le Guin's *Earthsea*. Homage, or push away?
+      mole-badgers sit close to *Avatar: The Last Airbender*, true names giving power
+      over someone sits close to Le Guin's *Earthsea*, and sparking life into inanimate
+      objects to carry out tasks (short of controlling unwilling people) sits close to
+      Awakening in Sanderson's *Warbreaker*. Homage, or push away?
 
 ## Parked ideas
 - Animal deities as the source (your concern: too close to a book you read).
