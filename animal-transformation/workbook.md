@@ -3,7 +3,8 @@
 **Status:** Stage 3: the magic system · **Your focus:** three core gaps in animal
 transformation — (1) use outside of combat, (2) what enables fluid combat instead of a
 solved meta of the same animals, and (3) concrete costs and limitations that make it
-interesting · **Last session:** 2026-12-02
+interesting (currently defining a combat-implication rubric for the limitation) · **Last
+session:** 2026-12-03
 
 ## The spark
 - **One-sentence pitch (user's words):** _TBD_ ("the core of this idea is that people can
@@ -18,7 +19,9 @@ interesting · **Last session:** 2026-12-02
   ("the dragon blows the storms away and the ox farms the ground"); "life bending battles"
   (stealing someone's life force or forcing transformations on others); a generic mana/stamina
   bar; Mistborn-style overly physical limits; fights interrupted by resisting animal
-  distractions ("wait, there's a mouse"); grotesque half-human-head transformations.
+  distractions ("wait, there's a mouse"); grotesque half-human-head transformations;
+  shifting cooldowns, mandatory time-in-form waits, or fixed warm-up sequences ("mouse
+  before hawk") that choke fluidity or force everyone down the same combat path.
 - **Inspirations named:** Wheel of Time, Spirit Animals, *The Strongest Sage with the
   Weakest Crest*, Avatar: The Last Airbender, maybe Attack on Titan. "I don't mind taking
   inspiration from the Wheel of Time but I do want it to have my own ideas."
@@ -74,22 +77,52 @@ interesting · **Last session:** 2026-12-02
 - **Limitations (cannot do):** today's ceiling is around dogs, rarely lions. Unable to
   bend someone else's life force, force transformations on them, or steal life force in
   combat — you can only channel it into yourself.
-  - *Higher-order limitation: _TBD_.* **Your criteria (2026-12-02):** (1) has a fresh,
-    fantasy-feeling spin (not a mana/stamina bar, not Mistborn-style physics); (2) fun and
-    interesting to experience in combat without pulling you out of the fight; (3) flows
-    naturally from what channeling life force / transforming *is*; (4) still applies even
-    to a Rand-level master.
-- **Weaknesses (can be exploited):** _TBD_ (floated: shielding like Wheel of Time; sub-limitation
-  float: wounds sustained in animal form carry over to your human form).
+  - *Higher-order limitation: _TBD_.* **Your rubric (2026-12-02, sharpened 2026-12-03):**
+    - *Two-part test:* (A) **Interesting idea** — an unexpected, fantasy-feeling spin
+      (not a plain mana bar, not Mistborn-style physics) that flows naturally from what
+      transforming / life force is; (B) **Interesting implication** — partly a judgment
+      call, producing fluid, imaginative, close, intense combat with **individual
+      variation** (non-standard paths dependent on the individual; some optimal meta paths
+      are fine as long as there's room for your own variation) and **creative space** to
+      play the system, without pulling you out of the fight. Still applies even to a
+      Rand-level master.
+    - *Compatible vs. incompatible with fluidity:* a resource bar, per-animal use cap, or
+      form cap can still allow fluid on-demand shifting while active; cooldowns between
+      shifts, mandatory stay durations, transition friction, or fixed warm-up sequences
+      ("mouse before hawk") hurt fluidity and force standard paths.
+    - *Non-combat hold (2026-12-03):* you must still be able to hold a form for a long time
+      outside combat (soaring through the sky as an owl, staying in form on a mission) —
+      fluidity should be pushed by **combat**, not forced all the time.
+- **Weaknesses (can be exploited):** _TBD_ (floated: shielding like Wheel of Time;
+  constantly changing external weakness that forces rapid shifting [2026-12-03];
+  sub-limitation float: wounds sustained in animal form carry over to your human form).
 - **Costs (what it takes):** _TBD_. None of the earlier floats (forgetting humanity /
   resisting animal distraction in combat, stamina/energy/maintenance bar, studying
   creature signatures) are locked in — you're not in love with them. New exploratory floats
-  (2026-12-02, none decided):
+  (2026-12-02–12-03, none decided):
+  - *heavily considering (not locked, 2026-12-03):* **lingering form cost / harder to pull
+    back** — staying in a form makes it harder to pull back, and swapping out and back
+    (e.g., bear → turtle → bear) still carries lingering cost from the prior form, creating
+    rising risk if you stay in one defensive or offensive mode and pushing creative reuse
+    (e.g., defensive forms used offensively). (Noted self-critique: neutral on individual
+    variation; if tied to forgetting/distraction, acts like a resource bar underneath and
+    can pull you out of combat.)
   - emotional / cognitive lens that shapes *how* you think without erasing human thought
     (e.g., as an owl you think more deeply, but are less willing to act)
   - keeping one part human (River Styx anchor; human head rejected as grotesque)
   - matching limb count (two arms, two legs → only four-limbed forms)
   - sub-limitation: wounds in animal form carry over to your human body
+  - twisted resource bar (2026-12-03): overcapping causes backlash, locks you out of
+    shifting back, or forces you to stay transformed; or running low / using more makes
+    shifting *easier* / addictive / harder to escape instead of harder
+  - individual-variation cost driver (2026-12-03): cost to shift into and hold a form
+    depends on something personal (goal, temperament, personality, upbringing, internal
+    state/experience, or how close your own life signature is to the animal's — less
+    difference = lower cost)
+  - strength vs. endurance tradeoff (2026-12-03): different bar shapes — shifting into
+    something very strong/hard vs. lower-power shifts into many animals for a long time
+  - conservation reset (2026-12-03): having to swap back into human periodically to pull
+    yourself back; or staying fluid to avoid a toll/backlash
 - **When someone forgets (decided):** people try their best to bring them back with tethers
   to their humanity: their favorite things, their favorite people. After a while "it's like
   a rabid dog, you just have to kill it."
@@ -159,6 +192,8 @@ interesting · **Last session:** 2026-12-02
 | 2026-12-02 | Protagonist is a Rand-style master with the fewest extra restrictions (access to all classes, still beatable by equal-level villains) | Keeping protagonist boxed into a narrow class |
 | 2026-12-02 | Higher-order limitation criteria: (1) fresh, fantasy-feeling spin, (2) fun inside combat without breaking flow, (3) flows naturally from what transforming/life force is, (4) still applies to the strongest | Straightforward mana/stamina bar; Mistborn-style hard physics; studying signatures; fighting off animal distractions |
 | 2026-12-02 | Some tactical standardization (like Aes Sedai weaves) is fine as long as there's an incentive to shift fluidly; no army/navy/air-force class split | Rigid military-branch classes |
+| 2026-12-03 | Sharpened limitation rubric into a two-part test: **interesting idea** (unexpected twist) + **interesting implication** (partly a judgment call; fluid on-demand shifting, individual variation / non-standard paths — with some optimal meta paths fine given room for personal variation — and creative combat space); ruled against shift cooldowns, mandatory time-in-form waits, transition friction for fluidity, and fixed warm-up sequences ("mouse before hawk"), while keeping resource/use caps compatible with fluidity | Fixed warm-up sequences; cooldowns between shifts; mandatory minimum stay per form; environmental external triggers and acquisition prerequisites (pushed back on) |
+| 2026-12-03 | You must still be able to hold a form for a long time outside combat (soaring as an owl, staying in form on a mission); combat should drive fluidity rather than fluidity being forced all the time | Forcing constant swapping even outside combat |
 
 ## Open questions
 **Latest priorities (2026-11-29–12-01):** costs, flaws, weaknesses, and limitations of
@@ -168,6 +203,18 @@ elemental animals · real-world uses without enslaving transformers · nature of
 how the villain interacts with the power.
 
 Magic
+- [ ] **Three detective questions parked to think through (2026-12-03) on "having to
+      swap":**
+      1. *Combat vs. peaceful flight:* since you can hold a form for a long time outside
+         combat (soaring as an owl, staying in form on a mission), what makes *combat*
+         force fluidity without forcing it everywhere? (Floated: partial shifting—like
+         only turning your arms into wings—costs less; your own tension check: why
+         wouldn't fighters just partial-shift in combat too?)
+      2. *Two-player fight:* can an opponent read when you're about to be forced out of a
+         form, and how does knowing your enemy *has* to swap become a weapon?
+      3. *Top-end huge roster:* why doesn't "having to swap" stop feeling like a real
+         limit for a Rand-style master with access to every animal, and what makes two
+         all-access masters still swap along completely different paths?
 - [ ] **Why isn't there an established combat meta (always bear for power, dragonfly for
       speed, hippo for tank)?** In the rhino→antelope→turtle / bluejay→woodpecker→bear
       sequence, both fighters shift freely across every class with no friction — which

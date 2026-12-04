@@ -1,15 +1,52 @@
 # Seed: organized
 
-> Your brainstorms from `seed.md` (2026-11-28 through 2026-12-02), sorted by topic so
+> Your brainstorms from `seed.md` (2026-11-28 through 2026-12-03), sorted by topic so
 > they're easier to read. Nothing new has been added. Where you floated more than one
 > option, all of them are listed. Questions you asked yourself are kept as questions.
 > "Decided" = you stated it plainly. "Floated" = you raised it as a possibility.
 > Dates show which brainstorm an item came from: [28], [29], [29b] (later on the 29th),
 > [29c] (third brainstorm on the 29th), [30] (earlier conversation on the 30th), [01]
 > (2026-12-01), [01b] (later on 2026-12-01), [01c] (third brainstorm on 2026-12-01), [02]
-> (2026-12-02), [02b] (later on 2026-12-02), or [02c] (third brainstorm on 2026-12-02).
+> (2026-12-02), [02b] (later on 2026-12-02), [02c] (third brainstorm on 2026-12-02), [03]
+> (2026-12-03), [03b] (later on 2026-12-03), [03c] (third brainstorm on 2026-12-03), or
+> [03d] (fourth brainstorm on 2026-12-03).
 
-## Your focus right now [29c, 30, 01, 02b, 02c]
+## Your focus right now [29c, 30, 01, 02b, 02c, 03, 03b, 03c, 03d]
+- [03, 03b, 03c, 03d] **Brainstorming method & rubric for the limitation:**
+  - *Method [03, 03b, 03c, 03d]:* Define criteria/filters for what makes a good idea
+    (accepting that some calls come down to judgment, not rigid rules); enumerate
+    limitation types into high-level categories; brute-force criteria against categories
+    rapid-fire (or twist/invert stock mechanics); zoom out and cluster your floated ideas
+    to spot the hidden "box" they share (e.g., realizing they are all resource bars
+    underneath) so you know what to think differently from; run detective tension-finding
+    passes checking where what a system forces rubs up against what you said you want;
+    repeat.
+  - *New criterion surfaced [03d]:* You want to be able to transform and **stay in a form
+    for a long time outside combat** (soaring as an owl, staying as something on a
+    mission) — you don't want transformation to be forced to stay fluid *all the time*;
+    **combat** should push fluidity without forcing fluidity everywhere.
+  - *Two-part test [03b, 03c]:*
+    1. **Interesting idea:** something suddenly different or unexpected ("oh, that's
+       different").
+    2. **Interesting implication:** following that rule down into combat produces scenes
+       that are genuinely fun to read — partly a **judgment call** [03c] — specifically:
+       - **Fluid, on-demand shifting** (imaginative animal-to-animal transitions in close,
+         intense fights).
+       - **Individual variation & non-standard pathways** (different fighters naturally
+         take different routes rather than converging on one standard sequence — which means
+         the rule likely has to depend on something individual about the fighter). *Note
+         [03c]:* in any competitive or resource-based system, some optimal "meta paths" will
+         emerge and that's fine as long as there's enough variation to do your own thing.
+       - **Creative space to play the system** (enough levers to write varied, clever
+         battles).
+  - *What harms or doesn't harm fluidity [03b]:*
+    - *Likely hurts:* cooldowns between transformations, mandatory minimum time in a form
+      (e.g., spending a minute in each animal), or fixed unlock/warm-up sequences (e.g.,
+      having to stay in a mouse/rat before turning into a hawk — turns fights into who
+      prepared/warmed up longer and forces everyone down the same path).
+    - *Does not rule out:* a resource bar, a limit on how many times you can shift into an
+      animal, or limits on which set of animals you can use — as long as while you have
+      the resource, you can still shift fluidly on demand.
 - [02b] Boiled the core magic-system gaps down to three things you don't like yet about the
   animal-transformation power:
   1. **Use outside of combat** — what is the real-world use?
@@ -171,6 +208,9 @@
   with particular hawk attributes.
 - **Floated [29]:** partial transformation: part-way into a turtle for armor while keeping
   human limbs.
+- **Floated [03d]:** transforming only a little bit (e.g., only transforming your arms
+  into wings) might be less costly — *your immediate question:* if partial shifting is
+  less costly, why wouldn't fighters just transform a little bit in combat too?
 - **Floated [30, expanded 01c]:** half-transformations / partial attribute shifts where
   you take the physical qualities of an animal you want without fully transforming, or
   mental/psychic qualities (like an owl thinking very deeply), inspired by *Spirit
@@ -256,6 +296,54 @@
     over to your human form.
   - *Emotional / cognitive lens without losing human thought:* e.g., as an owl you still
     think like a human, but think more deeply and are less willing to act.
+- **New floats [03, 03b] (twisting stock mechanics & individual variation):**
+  - *Overcapping a resource bar [03, 03b]:* once you go above your bar, you can't transform
+    back, suffer backlash, or are forced to stay transformed for a long time.
+  - *Inverted depletion [03b]:* instead of transformations getting harder as you run low,
+    they get *easier* the more you use them — maybe addictive, or harder to escape.
+  - *Cooldown / mandatory duration / warm-up sequence [03, 03b]:* e.g., having to spend
+    time in a mouse/rat before turning into a hawk (*your critique [03b]:* interesting idea,
+    but poor combat implication — turns battles into warm-up prep and forces standard
+    sequences, hurting fluidity).
+  - *Individual-variation cost driver [03b]:* each transformer varies in their ability to
+    channel certain forms based on something personal — goal, temperament, personality,
+    upbringing, or their life signature itself. Specifically: the closer your own life
+    signature is to an animal's, the less costly it is to force and hold that form because
+    there is less difference between them.
+  - *Reactions to other stock archetypes [03b]:* external trigger (possible); acquisition
+    prerequisite (doesn't end up doing much); transition friction / taking time (good
+    category); conservation/carryover (standard); toll/backlash (possible); external
+    counter & rules/vows (noted).
+- **New floats [03c] (lingering-form pressure & Criteria × Categories rapid-fire):**
+  - *Heavily considering (floated):* **Lingering form cost / harder to pull back** — the
+    longer you stay in a form, the harder it gets to pull back from it, so you must keep
+    shifting. Even if you swap across forms in the same role (e.g., defensive animals like
+    bear → turtle → bear), the earlier bear transformation still *lingers* (not a hard
+    cooldown, a lingering cost), so staying in one mode—whether pressed on defense or
+    pushing offense—carries rising risk and can push you to use defensive animals for
+    offensive traits. *Your self-critique [03c]:* passes fluid shifting (incentivizes
+    changing), neutral on individual variation and creative space; if tied to *forgetting*
+    (madness/distraction), at its core it behaves like a resource bar and risks pulling you
+    out of combat flow (a judgment call).
+  - *Rapid-fire for fluidity [03c]:*
+    - *Resource-bar variants (spotted as one shared "box"):* not shifting makes you weaker,
+      tired, lazy, or less able to transform.
+    - *Conservation:* having to swap back into human periodically to pull yourself back.
+    - *Toll / backlash:* needing to stay fluid to avoid the toll.
+    - *External weakness:* a constantly changing weakness that forces you to shift fast
+      enough.
+    - *Ruled against for fluidity:* external trigger (environmental — hard for two fighters
+      in the same place to differ unless interpreting it differently, which collapses to
+      internal state); acquisition prerequisite (don't really like); transition friction
+      (antithesis of fluidity).
+  - *Rapid-fire for individual variation [03c]:*
+    - *Resource bar — strength vs. endurance:* different bar amounts/lengths, or trading
+      off transforming into something very strong/hard vs. lower-power shifts into many
+      animals for a long time ("kind of an interesting idea").
+    - *Scope:* only being able to transform into certain types or categories of animals.
+    - *Internal trigger:* having to feel/think a certain way, be a certain person, have or
+      lack a certain experience, or hold something in your head or around you.
+    - *Transition friction:* varying per individual.
 - **Doubt [30]:** not in love with the threat of becoming the animal — sounds cool, but
   uneasy about its implications and what it means for how culture views them.
 - **Floated [28]:** people have forgotten how to keep themselves separate from their
