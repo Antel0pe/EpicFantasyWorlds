@@ -1,6 +1,6 @@
 # Seed: organized
 
-> Your brainstorms from `seed.md` (2026-11-28 through 2026-12-04), sorted by topic so
+> Your brainstorms from `seed.md` (2026-11-28 through 2026-12-05), sorted by topic so
 > they're easier to read. Nothing new has been added. Where you floated more than one
 > option, all of them are listed. Questions you asked yourself are kept as questions.
 > "Decided" = you stated it plainly. "Floated" = you raised it as a possibility.
@@ -447,6 +447,21 @@
 - **Decided [02c]:** the protagonist is a Rand-style master of the craft with the fewest
   limitations and everything at his disposal (still beatable), and villains must be at an
   equal power level so fights stay challenging and fun.
+- **Floated [05] (spark from AI-generated *Living Telos*):** liked *"something about
+  channeling a form requiring something from you"* (as in *Living Telos*: only acting in
+  alignment with an animal's essential verb, defined by how you personally understand that
+  beast, or the form locks/shatters).
+- **Floated / sketched [05] (magic mechanics & panic-lock):**
+  - Power level = ability to maintain bigger life-signature changes; bigger forms cost a
+    lot to maintain.
+  - Instinctual awakening: shaping life-signature power shows up as healing quickly,
+    vitality ("being more alive than others").
+  - Combat trap / losing control: if you panic or lose control of your life signature, it
+    starts to fray and you get locked in form unable to access your signature properly — the
+    longer you stay, the higher the risk of permanently losing control.
+  - Fluid shifting as a rare hidden talent: few have the dexterity for fluid animal-to-animal
+    shifting; most modern transformers snap back to human and re-transform after a pause
+    depending on ability and strength (lower control, measured, smaller scale today).
 - **Floated [29]:** a stance-based system where you must keep transforming and avoid
   staying in one form too long (tied to the cost above).
 - **Floated [30]:** shielding mechanics like Wheel of Time.
@@ -488,6 +503,20 @@
     existing transformers could channel more.
   - The strongest transformers were systematically killed, so the genes for strength were
     weeded out of the population.
+- **Sketched [05] (fading world, breaking, and scions of Death):**
+  - Power has been diminishing because Death sucks life force out of the world through
+    captured transformers (turned in "for their own good" because they're seen as volatile,
+    werewolf-like dangers, then used as conduits to drain the source).
+  - The world itself is fading as the protagonist grows up: more crop failures, weaker
+    animals, shorter people, scarcity conflict.
+  - The scions / hands of Death: a few elite transformers whom Death feeds life force to
+    keep alive forever as long as the drain flows. In the past, the greats were tempted by
+    Death to capture and sacrifice other transformers for greater and greater beasts, and
+    got turned — so the greatest "saviors" are secretly the reason for the world's
+    destruction.
+  - Public myth vs. past: people view transformers as always dangerous (or suddenly going
+    berserk), while telling fanciful stories of a prosperous age of great beasts (dragons
+    heating the continent, huge bulls tilling land, giant birds for flight).
 - **Questions you raised [29c]:**
   - If death drains the source, why is the protagonist the strongest in a long while?
   - What would a sudden power spike imply?
@@ -552,6 +581,15 @@
 - **Question you raised [29]:** why capture them?
 
 ## The protagonist
+- **Sketched [05] (protagonist arc & climax):**
+  - Grew up in a thieving guild/group ambushing travelers; left around 19 (vs. 16-17 [28]).
+  - First transformation alone in the woods after hearing myths: shifts into a tiny bluejay,
+    snatched by a hawk, and panic locks him in bluejay form.
+  - Captured and brought to a secret underground society of transformers who know the truth;
+    wildly oscillating between animals when captured reveals his hidden talent for fluid
+    transformations and great-beast power.
+  - Climax arc: fighting the great transformers / scions of Death; once all scions are
+    defeated, the leak of the life source is solved and the world comes back to life.
 - **Decided [28]:** lower class; left his village young; grew up in a thieving gang; left
   at 16-17 to be left alone; saves a kidnapped noble family and is taken to the capital.
 - **Decided [29]:** he's like the Light's champion and will be the most powerful.

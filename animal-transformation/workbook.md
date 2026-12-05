@@ -3,8 +3,9 @@
 **Status:** Stage 3: the magic system · **Your focus:** three core gaps in animal
 transformation — (1) use outside of combat, (2) what enables fluid combat instead of a
 solved meta of the same animals, and (3) concrete costs and limitations that make it
-interesting (sharpened 2026-12-04: simple core rule with emergent game-design depth) ·
-**Last session:** 2026-12-04
+interesting (2026-12-05: sketched a unified spine tying Death's drain, scions, panic-lock,
+rare fluid-shifting talent, and a *"channeling a form requires something from you"* spark) ·
+**Last session:** 2026-12-05
 
 ## The spark
 - **One-sentence pitch (user's words):** _TBD_ ("the core of this idea is that people can
@@ -130,6 +131,17 @@ interesting (sharpened 2026-12-04: simple core rule with emergent game-design de
     something very strong/hard vs. lower-power shifts into many animals for a long time
   - conservation reset (2026-12-03): having to swap back into human periodically to pull
     yourself back; or staying fluid to avoid a toll/backlash
+  - *New exploratory floats (2026-12-05, not locked):*
+    - **Channeling requires something from you** (spark from `[AI-generated]` *Living Telos*:
+      acting in alignment with an animal's essential verb as you understand it, or the form
+      locks/shatters).
+    - **Panic / loss of signature control:** bigger life-signature changes cost more to
+      maintain; in combat, panicking or losing control frays your signature and locks you in
+      form (unable to access your signature to shift properly), risking permanent loss of
+      control the longer you stay.
+    - **Rare fluid-shifting talent:** most modern transformers snap back to human and pause
+      before re-transforming; only a rare few (including the protagonist) have the dexterity
+      for fluid animal-to-animal shifting.
 - **When someone forgets (decided):** people try their best to bring them back with tethers
   to their humanity: their favorite things, their favorite people. After a while "it's like
   a rabid dog, you just have to kill it."
