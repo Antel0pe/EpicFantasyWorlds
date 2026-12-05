@@ -3,8 +3,8 @@
 **Status:** Stage 3: the magic system · **Your focus:** three core gaps in animal
 transformation — (1) use outside of combat, (2) what enables fluid combat instead of a
 solved meta of the same animals, and (3) concrete costs and limitations that make it
-interesting (currently defining a combat-implication rubric for the limitation) · **Last
-session:** 2026-12-03
+interesting (sharpened 2026-12-04: simple core rule with emergent game-design depth) ·
+**Last session:** 2026-12-04
 
 ## The spark
 - **One-sentence pitch (user's words):** _TBD_ ("the core of this idea is that people can
@@ -77,10 +77,17 @@ session:** 2026-12-03
 - **Limitations (cannot do):** today's ceiling is around dogs, rarely lions. Unable to
   bend someone else's life force, force transformations on them, or steal life force in
   combat — you can only channel it into yourself.
-  - *Higher-order limitation: _TBD_.* **Your rubric (2026-12-02, sharpened 2026-12-03):**
+  - *Higher-order limitation: _TBD_.* **Your rubric (2026-12-02, sharpened 2026-12-03–12-04):**
+    - *Simplicity + Depth (2026-12-04):* Doesn't have to be strictly one sentence, but the
+      core concept must be **simple and easy to explain to a stranger** — and as you
+      explore deeper, it naturally opens up into rich variation, different strategies,
+      exciting combat to watch, surprising moves, and surprising consequences (low
+      complexity, high emergent depth; avoid stapling extra clauses onto rules).
     - *Two-part test:* (A) **Interesting idea** — an unexpected, fantasy-feeling spin
-      (not a plain mana bar, not Mistborn-style physics) that flows naturally from what
-      transforming / life force is; (B) **Interesting implication** — partly a judgment
+      (not a plain mana bar, not physical exertion as the main component, not Mistborn-style
+      physics) that flows naturally from what transforming / life force is, where the
+      implications aren't immediately obvious and become something to explore [2026-12-04];
+      (B) **Interesting implication** — partly a judgment
       call, producing fluid, imaginative, close, intense combat with **individual
       variation** (non-standard paths dependent on the individual; some optimal meta paths
       are fine as long as there's room for your own variation) and **creative space** to
@@ -193,6 +200,7 @@ session:** 2026-12-03
 | 2026-12-02 | Higher-order limitation criteria: (1) fresh, fantasy-feeling spin, (2) fun inside combat without breaking flow, (3) flows naturally from what transforming/life force is, (4) still applies to the strongest | Straightforward mana/stamina bar; Mistborn-style hard physics; studying signatures; fighting off animal distractions |
 | 2026-12-02 | Some tactical standardization (like Aes Sedai weaves) is fine as long as there's an incentive to shift fluidly; no army/navy/air-force class split | Rigid military-branch classes |
 | 2026-12-03 | Sharpened limitation rubric into a two-part test: **interesting idea** (unexpected twist) + **interesting implication** (partly a judgment call; fluid on-demand shifting, individual variation / non-standard paths — with some optimal meta paths fine given room for personal variation — and creative combat space); ruled against shift cooldowns, mandatory time-in-form waits, transition friction for fluidity, and fixed warm-up sequences ("mouse before hawk"), while keeping resource/use caps compatible with fluidity | Fixed warm-up sequences; cooldowns between shifts; mandatory minimum stay per form; environmental external triggers and acquisition prerequisites (pushed back on) |
+| 2026-12-04 | Added **simplicity + emergent depth** to the rubric (game-design lens): the core rule itself must be simple (one sentence) and branch out into depth, strengths, weaknesses, and unique combat situations — not a complex multi-clause system | Complex multi-clause mechanics produced by the swarm experiments |
 | 2026-12-03 | You must still be able to hold a form for a long time outside combat (soaring as an owl, staying in form on a mission); combat should drive fluidity rather than fluidity being forced all the time | Forcing constant swapping even outside combat |
 
 ## Open questions
@@ -248,7 +256,12 @@ Magic
         stays; (2) store your original signature somewhere; (3) remember it to rebuild
         yourself; (4) homeostasis pulling you back to baseline; (5) an external trigger
         (leaning against — prefers nothing outside yourself able to change your
-        signature).
+        signature); (6) **two life signatures** — having two and overriding one [2026-12-04,
+        cut off mid-thought].
+      - **Temporary vs. permanent rewriting & world pushback [2026-12-04]:** what's the
+        difference between rewriting who you are temporarily vs. permanently, and what do
+        you have to do to make it temporary? Does the world punish you in some way for
+        pulling life force or changing your being?
       - **Human self-editing:** if you can mold your own signature, can you become any
         kind of human (extremely funny, very angry, taller, looking like someone else)?
       - **Instinct bleed as a Weakness:** if someone turns into a mouse next to an owl, do

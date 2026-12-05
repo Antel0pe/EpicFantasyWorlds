@@ -1,6 +1,6 @@
 # Seed: organized
 
-> Your brainstorms from `seed.md` (2026-11-28 through 2026-12-03), sorted by topic so
+> Your brainstorms from `seed.md` (2026-11-28 through 2026-12-04), sorted by topic so
 > they're easier to read. Nothing new has been added. Where you floated more than one
 > option, all of them are listed. Questions you asked yourself are kept as questions.
 > "Decided" = you stated it plainly. "Floated" = you raised it as a possibility.
@@ -8,10 +8,26 @@
 > [29c] (third brainstorm on the 29th), [30] (earlier conversation on the 30th), [01]
 > (2026-12-01), [01b] (later on 2026-12-01), [01c] (third brainstorm on 2026-12-01), [02]
 > (2026-12-02), [02b] (later on 2026-12-02), [02c] (third brainstorm on 2026-12-02), [03]
-> (2026-12-03), [03b] (later on 2026-12-03), [03c] (third brainstorm on 2026-12-03), or
-> [03d] (fourth brainstorm on 2026-12-03).
+> (2026-12-03), [03b] (later on 2026-12-03), [03c] (third brainstorm on 2026-12-03),
+> [03d] (fourth brainstorm on 2026-12-03), [04] (2026-12-04), [04b] (later on 2026-12-04),
+> or [04c] (third brainstorm on 2026-12-04).
 
-## Your focus right now [29c, 30, 01, 02b, 02c, 03, 03b, 03c, 03d]
+## Your focus right now [29c, 30, 01, 02b, 02c, 03, 03b, 03c, 03d, 04, 04b, 04c]
+- [04, 04b] **Simplicity at the core, depth in play (game-design lens):**
+  - *Reaction to swarm experiments:* the promoted ideas all felt too complex.
+  - *What's missing:* a **simple** core concept (doesn't have to be strictly one sentence,
+    just easy to explain to a stranger — like *"you can transform into animals, but if you
+    stay too long you start to forget you are human"*) that **branches out** into rich
+    variation, interesting situations, exciting combat to watch, different strategies,
+    surprising moves, and surprising consequences — like game design: a simple system with
+    a twist, strengths, weaknesses, and depth.
+- [04c] **Why "something different" matters for the limitation:**
+  - The main component won't be physical exertion (like working out and getting tired).
+  - What made *forgetting* interesting wasn't just being new — it's that when the cost is
+    in an unexpected domain, **the implications aren't immediately obvious**, and exploring
+    those implications becomes the fun part.
+  - Asking: how do you come up with unexpected ideas? What other buckets/categories exist
+    beyond physical exertion?
 - [03, 03b, 03c, 03d] **Brainstorming method & rubric for the limitation:**
   - *Method [03, 03b, 03c, 03d]:* Define criteria/filters for what makes a good idea
     (accepting that some calls come down to judgment, not rigid rules); enumerate
@@ -354,11 +370,19 @@
   keep some of the animal (e.g. wolf) with you and struggle even as a human — making
   werewolf-like stories natural in this world, or succumbing particularly hard to a
   certain class of madness.
-- **Questions & candidates on returning from a full signature shift [01c]:**
-  - *Questions:* Once your signature is an owl's, where do you put your original human
+- **Questions & candidates on returning from a full signature shift [01c, 04c]:**
+  - *Questions [01c]:* Once your signature is an owl's, where do you put your original human
     signature so you can shift back? If you fully switch and forget humanity, why wouldn't
     the owl immediately fly off for mice?
-  - *Floated candidates:*
+  - *Questions [04c]:* What are the implications of not being human, changing your being,
+    pulling life force into your body, moving around as an animal, or having different
+    senses, worldview, or instincts? Does the world punish you in some way? What's the
+    difference between rewriting who you are **temporarily vs. permanently**, and what
+    would you have to do in order to do it temporarily?
+  - *Floated [04c] (cut off mid-thought):* **Two life signatures** — what if you had two
+    life signatures and overrode one? What would the implication of having two life
+    signatures be?
+  - *Floated candidates [01c]:*
     - keep a small piece of humanity / an "imperfect owl signature" (controlling your
       signature so the human switch stays)
     - store your original human signature somewhere
