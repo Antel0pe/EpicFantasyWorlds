@@ -1,6 +1,6 @@
 # Seed: organized
 
-> Your brainstorms from `seed.md` (2026-11-28 through 2026-12-05), sorted by topic so
+> Your brainstorms from `seed.md` (2026-11-28 through 2026-12-06), sorted by topic so
 > they're easier to read. Nothing new has been added. Where you floated more than one
 > option, all of them are listed. Questions you asked yourself are kept as questions.
 > "Decided" = you stated it plainly. "Floated" = you raised it as a possibility.
@@ -10,9 +10,41 @@
 > (2026-12-02), [02b] (later on 2026-12-02), [02c] (third brainstorm on 2026-12-02), [03]
 > (2026-12-03), [03b] (later on 2026-12-03), [03c] (third brainstorm on 2026-12-03),
 > [03d] (fourth brainstorm on 2026-12-03), [04] (2026-12-04), [04b] (later on 2026-12-04),
-> or [04c] (third brainstorm on 2026-12-04).
+> [04c] (third brainstorm on 2026-12-04), [05] (2026-12-05), [06] (2026-12-06), [06b]
+> (later on 2026-12-06), or [06c] (third brainstorm on 2026-12-06).
 
-## Your focus right now [29c, 30, 01, 02b, 02c, 03, 03b, 03c, 03d, 04, 04b, 04c]
+## Your focus right now [29c, 30, 01, 02b, 02c, 03, 03b, 03c, 03d, 04, 04b, 04c, 06, 06b, 06c]
+- [06c] **Checking remaining tensions in the updated story structure & myths:**
+  - *Myths vs. the 5 Scions' powers:* you want twisted myths of lost abilities (fluid
+    single-person shifting remembered as named squads/units; actual dragons remembered as
+    wood-fired "dragon" furnaces), **but** if the 5 living Greats can still openly become
+    dragons and fluidly shift, nobody would treat those as myths. Floated [06c]: maybe in
+    return the Greats gave up/lost their own transformations as part of their public purity
+    — *immediate tension (cut off mid-thought):* why would they give up the ability to fly
+    (and how does that interact with fighting them in Act 3)?
+- [06b] **Focus next on the Turning / Breaking-style event itself:**
+  - Nail down the exact period when the Greats were offered eternal life and vitality: what
+    they actually did, how they captured the other transformers, what impact that had on the
+    world, and what story convinced ordinary people that other transformers must be
+    slaughtered or handed over to the Greats "for safekeeping" (while conveniently
+    exempting the Greats themselves). Once the event is clear, its knock-on cause and
+    effect will be much easier to check.
+- [06] **Tensions in the 2026-12-05 story & magic spine that need untangling:**
+  - Why ordinary people believe transformers went berserk (or are evil when they pop up
+    naturally) while still holding stories, myths, or dreams of an age when transformers
+    were common, useful, and good — and what people *believe* made transformation change.
+  - Whether losing alignment / panicking **locks** you in animal form or makes your
+    signature **flicker and pull back to human** ("not sure if being stuck as that animal
+    makes sense").
+  - Why the immortal Great Transformers aren't openly ruling the world with a monopoly on
+    dragons/great beasts — or, if ordinary people see the Greats as keeping them safe, how
+    they convince the public that *natural* transformers are evil while they aren't (needs
+    more than just spinning stories that the others attacked them).
+  - Why the **underground society** can tap into the source cleanly if Death's drain makes
+    the source scarce or turns regular transformations grotesque — and if grotesque
+    transformers come from a different personal/subsection source, why they would transform
+    at all when transforming is intentional.
+  - How transformers can hide at all if passive access to life force is visible.
 - [04, 04b] **Simplicity at the core, depth in play (game-design lens):**
   - *Reaction to swarm experiments:* the promoted ideas all felt too complex.
   - *What's missing:* a **simple** core concept (doesn't have to be strictly one sentence,
@@ -140,6 +172,10 @@
 - **Floated [29]:** class could be tied to your birth year, like the Chinese zodiac.
 - **Floated [29, 01b]:** power could be defined by *dexterity* in controlling/editing the
   signature (how finely you can edit it) vs. *how much* you are able to edit.
+- **Decided [06, expanded 06c]:** alongside power scaling, there is **dexterity scaling** —
+  the rare talent of fluid shifting [06], which *also* governs how quickly and effectively
+  you can concentrate pure life force out of the diluted/decay-filled source (letting the
+  protagonist sustain much greater forms faster) [06c].
 - **Doubt [01b]:** being stronger in certain transformations or types of animals feels like
   a well-explored trope.
 - **Note / pushed back on [02c]:** dividing classes into combat / aerial / naval
@@ -209,7 +245,18 @@
 - **Considered, likely rejected [28]:** animal deities as the source (too close to a book
   you read).
 - **Question you raised [29]:** what is the true nature of the power?
-- **Your struggle [29b]:** how the source really works.
+- **Your struggle [29b, 06], resolved via dilution [06c]:**
+  - [06] wondered whether life force is one shared pool or separate subsections.
+  - **Committed / liked [06c] (diluted juice / decay):** like drinking juice and pouring
+    water back in so the volume looks the same, Death has been drinking pure life force and
+    replacing it with decay ("death juice"), steadily lowering the concentration/purity of
+    life in the world. Drawing naively pulls diluted decay; the underground society knows
+    a technique (passed down from surviving original Greats) to delve past the facade and
+    **concentrate/separate pure life force from the decay**. Because concentrating takes
+    time and effort, modern forms are smaller — though great beasts are still reachable if
+    you have the time or high **dexterity** with the life source [06c]. (Earlier [06c] also
+    briefly floated and rejected storing vials of life force, since that would still drain
+    the world.)
 
 ## Combinations and partial forms
 - **Floated [28, restated 30]:** combination animals, e.g. a flying lion from bird plus
@@ -240,8 +287,16 @@
   can't transform themselves. (On [29c]: "you cant transform somebody else.")
 - **Floated [28]:** elemental abilities, e.g. dragons shooting fire.
 - **Floated [30]:** "shining" or vitality due to the life force.
-- **Floated [30]:** life conduction opening the possibility of healing wounds and
-  immortality.
+- **Question / tension [06], new floats [06b]:** given that you can kind of see people who
+  transform because they have access to life force, how could they hide it? [06] → **Floated
+  [06b]:** maybe visible vitality / faster healing isn't something that happens for regular
+  transformers, only something people always thought *should* have been possible — so only
+  the Greats can do it, or maybe it's a specific talent ("not so sure").
+- **Floated [30], then ruled out for normal transformers [06]:** life conduction opening
+  the possibility of healing wounds and immortality [30] → **Decided [06]:** even though you
+  can grasp life force and be healthy, **you cannot extend your own life force or live
+  forever as a transformer**; you still die at a relatively normal age (only Death's bargain
+  grants infinite life).
 - **Floated [30]:** shielding, like Wheel of Time mechanics.
 - **Floated [30]:** a store of life essence (basically a *ter'angreal*) that transformers
   can use / harness for inventions and wondrous things like flying on their own or farming
@@ -447,21 +502,33 @@
 - **Decided [02c]:** the protagonist is a Rand-style master of the craft with the fewest
   limitations and everything at his disposal (still beatable), and villains must be at an
   equal power level so fights stay challenging and fun.
-- **Floated [05] (spark from AI-generated *Living Telos*):** liked *"something about
+- **Floated [05], expanded [06] (channeling requires alignment):** liked *"something about
   channeling a form requiring something from you"* (as in *Living Telos*: only acting in
   alignment with an animal's essential verb, defined by how you personally understand that
-  beast, or the form locks/shatters).
-- **Floated / sketched [05] (magic mechanics & panic-lock):**
+  beast, or the form locks/shatters) [05]. Expanded [06]: when you channel, your life
+  signature requires **alignment** — mirroring the mental state of that animal and feeling
+  how the animal moves (e.g., going inwards / protecting as a turtle, wisely flying away as
+  an owl, feeling the grace and power of your jump to glide in an owl or leap as an
+  antelope).
+- **Floated / sketched [05], questioned [06] (panic-lock vs. flicker back to human):**
   - Power level = ability to maintain bigger life-signature changes; bigger forms cost a
-    lot to maintain.
+    lot to maintain [05]. Alongside power scaling is **dexterity scaling** — the rare talent
+    of fluid shifting [05, 06].
   - Instinctual awakening: shaping life-signature power shows up as healing quickly,
-    vitality ("being more alive than others").
-  - Combat trap / losing control: if you panic or lose control of your life signature, it
-    starts to fray and you get locked in form unable to access your signature properly — the
-    longer you stay, the higher the risk of permanently losing control.
+    vitality ("being more alive than others") [05].
+  - *Signature lock [05] vs. flicker back to human [06] vs. extreme-panic variants [06c]:*
+    on [05], panicking frays your signature and locks you in form. On [06], questioned
+    whether getting stuck makes sense if channeling requires mirroring the animal's mental
+    state (panicking would pull you back to human). On [06c], floated two **extreme-panic**
+    variants (seen during the Breaking): (1) over-pulling + panic **crystallizes** your
+    animal signature with the panic trapped inside so you become a crazed version of that
+    beast; or (2) intense panic locks into your signature so you **uncontrollably rebound /
+    oscillate back and forth** between human and animal — keeping the animal's traits and
+    panic across both until settling on one (an unfamiliar, berserk sight that only happens
+    in extreme panic).
   - Fluid shifting as a rare hidden talent: few have the dexterity for fluid animal-to-animal
     shifting; most modern transformers snap back to human and re-transform after a pause
-    depending on ability and strength (lower control, measured, smaller scale today).
+    depending on ability and strength (lower control, measured, smaller scale today) [05, 06].
 - **Floated [29]:** a stance-based system where you must keep transforming and avoid
   staying in one form too long (tied to the cost above).
 - **Floated [30]:** shielding mechanics like Wheel of Time.
@@ -503,23 +570,78 @@
     existing transformers could channel more.
   - The strongest transformers were systematically killed, so the genes for strength were
     weeded out of the population.
-- **Sketched [05] (fading world, breaking, and scions of Death):**
+- **Sketched [05], expanded & questioned [06] (fading world, breaking, and the Greats' deal
+  with Death):**
   - Power has been diminishing because Death sucks life force out of the world through
     captured transformers (turned in "for their own good" because they're seen as volatile,
-    werewolf-like dangers, then used as conduits to drain the source).
+    werewolf-like dangers, then used as conduits to drain the source) [05, 06].
   - The world itself is fading as the protagonist grows up: more crop failures, weaker
-    animals, shorter people, scarcity conflict.
-  - The scions / hands of Death: a few elite transformers whom Death feeds life force to
-    keep alive forever as long as the drain flows. In the past, the greats were tempted by
-    Death to capture and sacrifice other transformers for greater and greater beasts, and
-    got turned — so the greatest "saviors" are secretly the reason for the world's
-    destruction.
-  - Public myth vs. past: people view transformers as always dangerous (or suddenly going
-    berserk), while telling fanciful stories of a prosperous age of great beasts (dragons
-    heating the continent, huge bulls tilling land, giant birds for flight).
-- **Questions you raised [29c]:**
-  - If death drains the source, why is the protagonist the strongest in a long while?
-  - What would a sudden power spike imply?
+    animals, shorter people, scarcity conflict [05, 06].
+  - **Why the Greats turned & their public role [05, refined 06, decided 06b]:**
+    transformers used to be common [06]. Even though transformers can grasp life force and
+    stay healthy, they still die at a normal age ("why can't we live forever? we have
+    access to the life force, why can't we do it?") [06, 06b]. Death promised the Greats
+    infinite life, transformations, and immunity from death if they turned on their friends
+    and captured other transformers as conduits for him [05, 06, 06b]. **Decided [06b]:**
+    the Greats are **publicly well-known and liked** (people agree they do a good job and
+    should be there), not overly cruel tyrants — their main incentive is keeping the flow
+    of captured transformers coming so they live forever, and they can enjoy thousands of
+    years of opulence and great power even while famine and wars worsen for everyone else.
+  - **Liked / leaning toward [06b] ("heavenly mandate"):** when people ask why the Greats
+    have lived a thousand years when no one else ever has, they point to their immortality
+    itself as proof of God's grace / a heavenly mandate ("we're the rightful heirs of the
+    world").
+  - **Decided [06b]:** not a "lost memory" explanation — people still at least somewhat
+    remember the better time.
+  - **Floated, then pushed away from [06b] (tainted life force):** Death poisoning/tainting
+    the life force so novices pull naively, go wild, and ping the scions, while the
+    underground society learned to filter clean life force from tainted (requiring more
+    focus) — *pushed back on [06b]:* sounds too close to *The Wheel of Time*; wants to
+    explore ideas apart from that (even though general *Wheel of Time* similarities are
+    fine).
+  - **Floated effects of the drain on modern transformers [06, 06c]:** regular transformers
+    pull diluted, decay-laced life force without knowing how to concentrate it — turning
+    into **diseased, low-vitality, skin-and-bones animals** (which feels grotesque to them
+    and looks dangerous/corrupted) [06c] (earlier [06] also floated less access to the pool
+    or separate subsections of the source).
+  - **Sketched [06c] (the 50 Greats & the Breaking):** there were ~50 true Greats, and
+    **about 5** of them turned for Death's deal. Floated [06c]: the other ~40+ Greats went
+    to fight Death and the turned Greats, over-pulled desperately, realized at the last
+    moment they had been betrayed, panicked (crystallizing in beast form or rebounding
+    wildly between human and animal), and went across the world breaking it — before the 5
+    turned Greats subdued/drained them. Floated [06c]: **1–2 of the original 50 Greats
+    survived**, told a small underground group the truth, and taught them the secret
+    concentration technique to safely draw pure life force.
+  - **Public myth vs. past [05, 06, 06b]:** people view regular transformers as reviled
+    monsters/dangers who must be slaughtered or handed over to the Greats "for safekeeping,"
+    yet remember a prosperous age when transformers were revered and good. Floated stories
+    the Greats tell:
+    - the other transformers attacked them [06] ("needs to be more").
+    - the world's life force is fading because transformers use it in grotesque ways out of
+      harmony with life [06b].
+    - transformers of the past overpulled trying to build/do something, leaving less life
+      force in the world now [06b].
+    - hunting down all other transformers so they couldn't tell their side of the story,
+      letting the Greats say whatever they wanted [06b].
+    - *Key constraint noted [06b]:* any story blaming transformers has to conveniently
+      exclude why the Greats weren't part of the problem, and explain what differs between
+      the Greats/past transformers and transformers today.
+- **Questions you raised [29c, 06]:**
+  - If death drains the source, why is the protagonist the strongest in a long while? [29c]
+  - What would a sudden power spike imply? [29c]
+  - Why do people believe transformation changed — how do they believe transformers went
+    berserk while also believing in a past time (through stories, myths, or dreams) when
+    they weren't berserk and were good? [06]
+  - If the source is a drained pool (or turns shifters grotesque), why can the **underground
+    society** tap into it just fine while regular transformers struggle? And if grotesque
+    transformers have a different subsection of the source, why would they transform at all
+    when transforming is intentional? [06]
+  - Why wouldn't the immortal Great Transformers be visible in the open, transforming into
+    dragons with a global monopoly on the power (helping or enslaving people)? [06]
+  - How could ordinary people believe the Great Transformers are the ones keeping them safe
+    while transformers who pop up naturally are evil and not to be trusted? [06]
+  - Given that people with access to life force are visibly recognizable, how can
+    transformers hide it? [06]
 
 ## Myth and memory
 - **Decided [29, restated 30]:** you really like a myth twisted through generations, by
@@ -536,6 +658,20 @@
   remembered as a single person.
 - **Stated [29c]:** "i really like the myth ideas around how combination transformations
   are thought to be squadrons of separate transformers."
+- **Expanded [06c] (new myth ideas & the Scion paradox):**
+  - *Lost multi-shifting / great forms remembered as military units:* fluid multi-shifting
+    or great transformations remembered as named units (e.g., a unit of a thousand dogs, the
+    wolf unit, the dragon unit).
+  - *Everyday objects named after forgotten beasts ("dragon" furnaces):* people forgot
+    actual dragon-transformers kept things warm, so wood-fired furnaces are now called
+    "dragons" ("dragon-like furnaces").
+  - *Other myth topics noted to explore [06c]:* myths of Death; myths of old knowledge about
+    fluid dexterity and how the world worked with great animals.
+  - **Major tension spotted [06c]:** if the 5 living Scions/Greats can still openly
+    transform into dragons and fluidly shift, why would anyone think dragons or fluid
+    shifting are myths? *Floated fix & counter-tension [06c]:* maybe in return the Greats
+    gave up/lost their own transformations as proof of their purity ("removed it and lost
+    it") — *immediate question (cut off):* why would they give up the ability to fly?
 - **Question you raised [29c]:** what are other interesting myths about lost abilities?
 - **Question you raised [29]:** how might the knowledge be corrupted or passed down?
 
@@ -589,7 +725,9 @@
     wildly oscillating between animals when captured reveals his hidden talent for fluid
     transformations and great-beast power.
   - Climax arc: fighting the great transformers / scions of Death; once all scions are
-    defeated, the leak of the life source is solved and the world comes back to life.
+    defeated, the leak of the life source is solved, the accumulated decay is drawn out and
+    put elsewhere (cleansing), and the life force slowly builds back up as the world blooms
+    again [05, 06c].
 - **Decided [28]:** lower class; left his village young; grew up in a thieving gang; left
   at 16-17 to be left alone; saves a kidnapped noble family and is taken to the capital.
 - **Decided [29]:** he's like the Light's champion and will be the most powerful.
@@ -605,15 +743,21 @@
   — the limitations of power, discovering them, and fighting against the villain.
 - **Floated [28]:** it all culminates in a fight when the Dark One makes his move.
 
-## What's still open, in your words [29, 30, 01]
-- Costs, flaws, weaknesses, and limitations of transformer powers (forgetting vs. unable to
-  sustain / transform back)
+## What's still open, in your words [29, 30, 01, 06]
+- Costs, flaws, weaknesses, and limitations of transformer powers — specifically whether
+  losing alignment / panicking **snaps you back to human** or **locks you in form** [06]
+- Why people believe transformation changed (berserk/evil natural transformers vs. myths/dreams
+  of good past transformers), why the immortal Greats wouldn't openly hold a dragon monopoly,
+  and how ordinary people could trust the Greats as protectors while fearing natural
+  transformers [06]
+- How the source works so that Death's drain weakens or grotesquely warps regular
+  transformers while the underground society taps into it fine (and why anyone with a
+  grotesque transformation would intentionally shift) [06]
+- How transformers hide if passive access to life force is visible [06]
 - Why there wouldn't be an established combat meta (always bear for power, dragonfly for
   speed, hippo for tank) — and why the strongest don't just go straight to giant creatures
 - Whether to include made-up animals (electric, fire, mole-badgers) and if that pulls it
   into elemental powers
 - Real-world usage apart from war (without enslaving transformers for manual labor; why
   transform into an ox rather than use an ox?)
-- Why capture
-- What is the true nature of the power (is there another path besides "actually becoming"?)
-- What villains can't do well if harmony is the key
+- What villains can't do well if harmony/alignment is the key

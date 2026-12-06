@@ -1,11 +1,10 @@
 # Animal Transformation (working folder name): Workbook
 
-**Status:** Stage 3: the magic system · **Your focus:** three core gaps in animal
-transformation — (1) use outside of combat, (2) what enables fluid combat instead of a
-solved meta of the same animals, and (3) concrete costs and limitations that make it
-interesting (2026-12-05: sketched a unified spine tying Death's drain, scions, panic-lock,
-rare fluid-shifting talent, and a *"channeling a form requires something from you"* spark) ·
-**Last session:** 2026-12-05
+**Status:** Stage 4 / Stage 3: story structure, dilution mechanic & the myth-vs.-Scion
+tension · **Your focus:** resolving remaining tensions in the updated story structure —
+especially how the ~5 Greats relate to transformation publicly (so myths like "dragon"
+furnaces and squad-names make sense *without* losing their motivation to fly or Act 3's
+climax fights) · **Last session:** 2026-12-06 (third brainstorm)
 
 ## The spark
 - **One-sentence pitch (user's words):** _TBD_ ("the core of this idea is that people can
@@ -44,9 +43,14 @@ rare fluid-shifting talent, and a *"channeling a form requires something from yo
 - **Key regions & places:** a capital; villages. Otherwise _TBD_
 
 ## Cultures (cultural setting)
-- **Powers & government:** an emperor (secretly the Dark One's hand) who founded the
-  kingdom on the idea that transformers must be leashed; nobility. Otherwise _TBD_
-- **Religion & belief:** _TBD_
+- **Powers & government:** the Greats (ancient turned transformers / scions of Death) are
+  **publicly well-known and liked** — not overly cruel tyrants; people believe they do a
+  good job, while the Greats live in opulence for thousands of years and keep society stable
+  enough to maintain a steady supply of captured transformers ("given to them for
+  safekeeping"); nobility. Otherwise _TBD_
+- **Religion & belief:** _TBD_ (floated / liked [2026-12-06]: **heavenly mandate** — the
+  Greats justify their unprecedented 1,000-year lifespans as God's grace and proof they are
+  the rightful heirs of the world).
 - **Technology level:** _TBD_
 - **Social order, class, taboos:** lower class and nobles; criminal gangs; transformers
   hunted as evil. (Reopened as floated [2026-11-30]: fear of anything animal-associated;
@@ -57,10 +61,15 @@ rare fluid-shifting talent, and a *"channeling a form requires something from yo
   rather than regular names.
 
 ## The Magic
-- **Source:** something around life; it can be channeled to become other life. The power
-  is to channel life and mold yourself. You can use it to transform into any class.
-  Otherwise _TBD_ (floated: every being has life force and a signature; conducting life
-  force and changing your signature makes you become).
+- **Source:** life force in the world, which has been **diluted by Death** — like drinking
+  juice and pouring water back in so the total volume looks unchanged, Death siphons pure
+  life force through captured transformers and replaces it with **decay ("death juice")**,
+  lowering the concentration of life across the world. Concentrating/separating pure life
+  force from the decay takes time and effort (keeping modern forms smaller), though great
+  beasts remain possible with time or high dexterity. You can use the source to transform
+  into any class. (Floated: every being has life force and a signature; conducting life
+  force and changing your signature makes you become; naive pulls from the diluted source
+  produce diseased, skin-and-bones animal forms.)
 - **Hard ↔ soft (and why):** _TBD_
 - **Who can use it / how they're found / trained:** only some people; transformers are a
   class of people. Finding and training _TBD_
@@ -72,12 +81,19 @@ rare fluid-shifting talent, and a *"channeling a form requires something from yo
   antelope → turtle / bluejay → woodpecker / dragonfly → hawk → bear → hippo). Some army /
   tactical standardization (like Aes Sedai weaves) is natural, provided there is an
   incentive to shift fluidly. Classes so far: birds, agile/fast, offensive (though an
-  army/navy/air-force split is not wanted). Talent = your class; power = how big and
-  powerful an animal you can reach. Protagonist is a Rand-style master with access to all
-  classes and the fewest extra limitations (villains match his level).
+  army/navy/air-force split is not wanted). Talent = your class; **power scaling** = how
+  big and powerful a life-signature change you can reach/maintain; **dexterity scaling** =
+  rare talent governing both **fluid animal-to-animal shifting** (without pausing in human
+  form) and **how fast/effectively you concentrate pure life force out of the diluted
+  source** (enabling the protagonist to reach and sustain great beasts much faster).
+  Protagonist is a Rand-style master with access to all classes, great-beast power, and rare
+  fluid-shifting dexterity (villains match his level).
 - **Limitations (cannot do):** today's ceiling is around dogs, rarely lions. Unable to
   bend someone else's life force, force transformations on them, or steal life force in
-  combat — you can only channel it into yourself.
+  combat — you can only channel it into yourself. **Normal lifespan cap:** even though
+  grasping life force makes you healthy and vital, you cannot extend your own lifespan or
+  live forever as a transformer — you still die at a relatively normal age (only Death's
+  bargain overrides this).
   - *Higher-order limitation: _TBD_.* **Your rubric (2026-12-02, sharpened 2026-12-03–12-04):**
     - *Simplicity + Depth (2026-12-04):* Doesn't have to be strictly one sentence, but the
       core concept must be **simple and easy to explain to a stranger** — and as you
@@ -131,17 +147,20 @@ rare fluid-shifting talent, and a *"channeling a form requires something from yo
     something very strong/hard vs. lower-power shifts into many animals for a long time
   - conservation reset (2026-12-03): having to swap back into human periodically to pull
     yourself back; or staying fluid to avoid a toll/backlash
-  - *New exploratory floats (2026-12-05, not locked):*
-    - **Channeling requires something from you** (spark from `[AI-generated]` *Living Telos*:
-      acting in alignment with an animal's essential verb as you understand it, or the form
-      locks/shatters).
-    - **Panic / loss of signature control:** bigger life-signature changes cost more to
-      maintain; in combat, panicking or losing control frays your signature and locks you in
-      form (unable to access your signature to shift properly), risking permanent loss of
-      control the longer you stay.
-    - **Rare fluid-shifting talent:** most modern transformers snap back to human and pause
-      before re-transforming; only a rare few (including the protagonist) have the dexterity
-      for fluid animal-to-animal shifting.
+  - *New exploratory floats (2026-12-05–12-06, not locked):*
+    - **Channeling requires alignment (mental state + felt movement):** channeling an animal
+      requires mirroring its mental state and feeling how it moves — e.g., going inwards /
+      protecting as a turtle, wisely flying away as an owl, feeling the grace and power of
+      your jump as an antelope or owl [2026-12-06, expanding the 2026-12-05 *Living Telos*
+      spark].
+    - **Panic / losing alignment — flicker back to human vs. signature lock [active tension,
+      2026-12-06]:** on 2026-12-05, panicking frayed your signature and locked you *in*
+      animal form; on 2026-12-06, questioned whether getting stuck in form makes sense — if
+      holding a form requires mirroring the animal's mental state, panicking would make your
+      signature **flicker and pull you back to human** instead.
+    - **Rare fluid-shifting talent (dexterity scaling, decided 2026-12-06):** most modern
+      transformers snap back to human and pause before re-transforming; only a rare few
+      (including the protagonist) have the dexterity for fluid animal-to-animal shifting.
 - **When someone forgets (decided):** people try their best to bring them back with tethers
   to their humanity: their favorite things, their favorite people. After a while "it's like
   a rabid dog, you just have to kill it."
@@ -152,7 +171,7 @@ rare fluid-shifting talent, and a *"channeling a form requires something from yo
 | # | Era / event | Why it happened (link to magic or land) | What it left behind |
 |---|---|---|---|
 | 1 | Age of the greats (Age of Legends-style) | _TBD_ (floated: golden age of harmony of life and the natural world) | Memory of dragons, bigfoots, serpents; icon-names |
-| 2 | The breaking: the greatest transformers all die | _TBD_ (floated: the hand's betrayal and deal with the Dark One) | Knowledge lost; the hand is the only great transformer left |
+| 2 | The breaking: the other Greats fall | _TBD_ (sketched [2026-12-06c]: ~5 of ~50 Greats turned for Death's eternal-life deal; the ~40+ others fought Death/the 5, over-pulled in desperation upon realizing the betrayal, panicked into berserk/oscillating beasts that broke the world, and were subdued by the 5; 1–2 survivors founded the underground) | Knowledge lost; ~5 turned Greats rule as beloved immortals; underground preserves concentration technique |
 | 3 | The hand founds the kingdom | Convinces the world transformers are evil | Transformers hunted; "leash them" |
 | 4 | Recent decline | _TBD_ | Power scaling still falling in living memory |
 
@@ -162,7 +181,9 @@ rare fluid-shifting talent, and a *"channeling a form requires something from yo
   individuals who could each transform; really it was one person who could take every
   class. Scholars are skeptical one person could. The distortion runs as far as reading
   "the squadron's hand was an octopus, its foot a hawk" as positions held by different
-  people.
+  people. *(New myth floats [2026-12-06c]: wood-fired furnaces called "dragons" after
+  forgetting actual dragon-transformers heated the world; great transformations remembered
+  as military units like a unit of a thousand dogs, wolf unit, or dragon unit.)*
 
 ## Important people
 | Who | Role | Tension in the world they embody |
@@ -214,6 +235,10 @@ rare fluid-shifting talent, and a *"channeling a form requires something from yo
 | 2026-12-03 | Sharpened limitation rubric into a two-part test: **interesting idea** (unexpected twist) + **interesting implication** (partly a judgment call; fluid on-demand shifting, individual variation / non-standard paths — with some optimal meta paths fine given room for personal variation — and creative combat space); ruled against shift cooldowns, mandatory time-in-form waits, transition friction for fluidity, and fixed warm-up sequences ("mouse before hawk"), while keeping resource/use caps compatible with fluidity | Fixed warm-up sequences; cooldowns between shifts; mandatory minimum stay per form; environmental external triggers and acquisition prerequisites (pushed back on) |
 | 2026-12-04 | Added **simplicity + emergent depth** to the rubric (game-design lens): the core rule itself must be simple (one sentence) and branch out into depth, strengths, weaknesses, and unique combat situations — not a complex multi-clause system | Complex multi-clause mechanics produced by the swarm experiments |
 | 2026-12-03 | You must still be able to hold a form for a long time outside combat (soaring as an owl, staying in form on a mission); combat should drive fluidity rather than fluidity being forced all the time | Forcing constant swapping even outside combat |
+| 2026-12-06 | Normal lifespan limit: grasping life force gives health/vitality, but transformers cannot extend their own lifespan or live forever on their own — they die at a normal age (which is why Death's offer of eternal life tempted the Greats) | Natural immortality from life conduction (floated 2026-11-30) |
+| 2026-12-06 | Two scaling axes: **power scaling** (magnitude/size of life-signature change) and **dexterity scaling** (rare talent of fluid shifting) | Single undifferentiated power axis |
+| 2026-12-06 | The Greats are **publicly well-known and liked** (not overly cruel tyrants), living in opulence and enjoying eternal life while people willingly hand over wild transformers "for safekeeping"; cultural memory of the better past is *not* wiped; steer away from a *Wheel of Time*-style tainted/filtered life source | Greats also reviled or hidden; cruel enslavement; total amnesia; tainted source filtered by the underground (too close to *Wheel of Time*) |
+| 2026-12-06 | **~5 turned Greats** (floated: 5 among ~50 original Greats); **diluted-juice source mechanic** — Death drinks pure life force and replaces the volume with decay ("death juice"), so the underground must concentrate pure life force out of decay (making modern forms smaller/slower), **dexterity** speeds up that concentration (explaining the protagonist's great-beast reach), and Act 3 ends with drawing out the decay so the world blooms again | Separate personal/subsection sources; storing vials of life force |
 
 ## Open questions
 **Latest priorities (2026-11-29–12-01):** costs, flaws, weaknesses, and limitations of
@@ -325,6 +350,24 @@ Magic
 - [ ] What does shifting feel like?
 
 World and history
+- [ ] **Current focus — Remaining tensions in `story-structure.md` (2026-12-06, third brainstorm):**
+      1. *Myths vs. the 5 Scions' powers (cut off mid-thought):* if the 5 living Greats can
+         openly transform into dragons and fluidly shift, nobody would treat dragons ("just
+         furnaces") or fluid multi-shifting ("just army squads") as myths. Floated: maybe in
+         return the Greats gave up/lost their own transformations as proof of their purity —
+         **tension:** why would they give up the ability to fly, and how do they fight the
+         protagonist in Act 3 if they lost transformation?
+      2. *Normal panic vs. extreme panic (and Act 1 bluejay beat):* how do alignment
+         flicker-back to human [06], crystallized beast panic [06c], and uncontrolled
+         human-animal rebounding oscillation [06c] fit together — and why isn't the
+         protagonist's first naive bluejay shift in Act 1 sickly/emaciated from the diluted
+         source?
+      3. *The Breaking trigger:* in the ~5-of-50 Breaking sketch, what drew the ~45 Greats
+         into fighting Death in the first place, and how did the 5 betrayers emerge looking
+         blameless to the public?
+      4. *Visible vitality & detection:* still open whether visible vitality/fast healing
+         belongs only to the 5 Greats (or a talent), and how the underground finds the
+         protagonist before the Greats' hunters do.
 - [ ] **Real-world uses without manual-labor enslavement:** why transform into an ox
       instead of leashing/using an ox (even in an age of harmony)? Floated alternatives:
       - stored life essence (*ter'angreal*-like items) for inventions, flying on your own,
