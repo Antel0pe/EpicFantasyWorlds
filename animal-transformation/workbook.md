@@ -1,10 +1,9 @@
 # Animal Transformation (working folder name): Workbook
 
-**Status:** Stage 4 / Stage 3: story structure, dilution mechanic & the myth-vs.-Scion
-tension · **Your focus:** resolving remaining tensions in the updated story structure —
-especially how the ~5 Greats relate to transformation publicly (so myths like "dragon"
-furnaces and squad-names make sense *without* losing their motivation to fly or Act 3's
-climax fights) · **Last session:** 2026-12-06 (third brainstorm)
+**Status:** Stage 4 / Stage 3: story structure, villain motivation & the myth-vs.-Scion
+tension · **Your focus:** nailing the ~5 Scions' motivation ("subtly right, ultimately
+wrong") and whether they still transform or lost the ability to rewrite their own signatures
+through Death's bargain · **Last session:** 2026-12-07
 
 ## The spark
 - **One-sentence pitch (user's words):** _TBD_ ("the core of this idea is that people can
@@ -193,7 +192,9 @@ climax fights) · **Last session:** 2026-12-06 (third brainstorm)
 | The Dark One (unnamed) | In doubt. Latest float: death itself, feeding on/draining life force through transformers | _TBD_ |
 
 - **What you want from the villain:** not a mindless force; someone who observes something
-  astute about the world. "Ultimately stories are about the villains."
+  astute about the world — specifically a motivation that is **"subtly right, ultimately
+  wrong"** (Thanos-style: clearly evil, yet driven by an understandable, followable thread of
+  logic [2026-12-07]). "Ultimately stories are about the villains."
 
 ## Connections
 - Decline since the breaking → today's weak ceiling (dogs, rarely lions).
@@ -239,6 +240,7 @@ climax fights) · **Last session:** 2026-12-06 (third brainstorm)
 | 2026-12-06 | Two scaling axes: **power scaling** (magnitude/size of life-signature change) and **dexterity scaling** (rare talent of fluid shifting) | Single undifferentiated power axis |
 | 2026-12-06 | The Greats are **publicly well-known and liked** (not overly cruel tyrants), living in opulence and enjoying eternal life while people willingly hand over wild transformers "for safekeeping"; cultural memory of the better past is *not* wiped; steer away from a *Wheel of Time*-style tainted/filtered life source | Greats also reviled or hidden; cruel enslavement; total amnesia; tainted source filtered by the underground (too close to *Wheel of Time*) |
 | 2026-12-06 | **~5 turned Greats** (floated: 5 among ~50 original Greats); **diluted-juice source mechanic** — Death drinks pure life force and replaces the volume with decay ("death juice"), so the underground must concentrate pure life force out of decay (making modern forms smaller/slower), **dexterity** speeds up that concentration (explaining the protagonist's great-beast reach), and Act 3 ends with drawing out the decay so the world blooms again | Separate personal/subsection sources; storing vials of life force |
+| 2026-12-07 | Sharpened villain motivation rubric: must be **"subtly right, ultimately wrong"** (Thanos-style: clearly evil, yet driven by a followable thread of logic you can understand) | Purely sympathetic eco-protection or flat greed without a logical thread |
 
 ## Open questions
 **Latest priorities (2026-11-29–12-01):** costs, flaws, weaknesses, and limitations of
@@ -350,22 +352,39 @@ Magic
 - [ ] What does shifting feel like?
 
 World and history
-- [ ] **Current focus — Remaining tensions in `story-structure.md` (2026-12-06, third brainstorm):**
-      1. *Myths vs. the 5 Scions' powers (cut off mid-thought):* if the 5 living Greats can
-         openly transform into dragons and fluidly shift, nobody would treat dragons ("just
-         furnaces") or fluid multi-shifting ("just army squads") as myths. Floated: maybe in
-         return the Greats gave up/lost their own transformations as proof of their purity —
-         **tension:** why would they give up the ability to fly, and how do they fight the
-         protagonist in Act 3 if they lost transformation?
-      2. *Normal panic vs. extreme panic (and Act 1 bluejay beat):* how do alignment
+- [ ] **Current focus — The 5 Scions' motivation & `story-structure.md` tensions (2026-12-06–12-07):**
+      1. *The 5 Scions' "subtly right, ultimately wrong" motivation [2026-12-07]:*
+         - Floated candidates: (a) **knowledge-hungry experimenters** uncaring about others,
+           wanting to unlock life force's true powers via Death's gift of eternal time
+           (*"could be interesting actually"*); (b) **forbidden life-extension** (life force
+           could extend life all along, and they overthrew the old order to use it); (c)
+           **prioritizing humans over world-harmony** (sacrificing the world—raising the
+           question of why living in a famine-ridden world stays worthwhile, and whether life
+           force can keep people from getting sick while hungry); (d) **transformer pride over
+           ordinary humans**; (e) eco-terrorist reaction to dragons/humans exploiting nature
+           (*"not really that interesting"*); (f) world needing sickness/shorter lives
+           (*"doesn't seem that interesting"*).
+         - Underlying world question [2026-12-07]: what conflict naturally arises in a society
+           where different levels of power let people transform into vastly different animals?
+      2. *Myths vs. the 5 Scions' powers [2026-12-06c, revisited 2026-12-07]:* if the 5 living
+         Greats can openly transform into dragons and fluidly shift, nobody would treat
+         dragons ("just furnaces") or fluid multi-shifting ("just army squads") as myths.
+         Earlier float [06c]: voluntarily giving up transformation as proof of purity.
+         **New float / leaning [2026-12-07]:** feels hard to believe they would ever choose to
+         stop transforming — leaning that they *would* keep transforming, **unless** Death
+         took the ability from them because relying on other people's siphoned life force
+         meant they couldn't rewrite their own signatures anymore (**tension:** how does Act
+         3's climax fight work if they can't transform, or how do the myths survive if they
+         can?).
+      3. *Normal panic vs. extreme panic (and Act 1 bluejay beat):* how do alignment
          flicker-back to human [06], crystallized beast panic [06c], and uncontrolled
          human-animal rebounding oscillation [06c] fit together — and why isn't the
          protagonist's first naive bluejay shift in Act 1 sickly/emaciated from the diluted
          source?
-      3. *The Breaking trigger:* in the ~5-of-50 Breaking sketch, what drew the ~45 Greats
+      4. *The Breaking trigger:* in the ~5-of-50 Breaking sketch, what drew the ~45 Greats
          into fighting Death in the first place, and how did the 5 betrayers emerge looking
          blameless to the public?
-      4. *Visible vitality & detection:* still open whether visible vitality/fast healing
+      5. *Visible vitality & detection:* still open whether visible vitality/fast healing
          belongs only to the 5 Greats (or a talent), and how the underground finds the
          protagonist before the Greats' hunters do.
 - [ ] **Real-world uses without manual-labor enslavement:** why transform into an ox

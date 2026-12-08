@@ -1,6 +1,6 @@
 # Seed: organized
 
-> Your brainstorms from `seed.md` (2026-11-28 through 2026-12-06), sorted by topic so
+> Your brainstorms from `seed.md` (2026-11-28 through 2026-12-07), sorted by topic so
 > they're easier to read. Nothing new has been added. Where you floated more than one
 > option, all of them are listed. Questions you asked yourself are kept as questions.
 > "Decided" = you stated it plainly. "Floated" = you raised it as a possibility.
@@ -11,9 +11,15 @@
 > (2026-12-03), [03b] (later on 2026-12-03), [03c] (third brainstorm on 2026-12-03),
 > [03d] (fourth brainstorm on 2026-12-03), [04] (2026-12-04), [04b] (later on 2026-12-04),
 > [04c] (third brainstorm on 2026-12-04), [05] (2026-12-05), [06] (2026-12-06), [06b]
-> (later on 2026-12-06), or [06c] (third brainstorm on 2026-12-06).
+> (later on 2026-12-06), [06c] (third brainstorm on 2026-12-06), or [07] (2026-12-07).
 
-## Your focus right now [29c, 30, 01, 02b, 02c, 03, 03b, 03c, 03d, 04, 04b, 04c, 06, 06b, 06c]
+## Your focus right now [29c, 30, 01, 02b, 02c, 03, 03b, 03c, 03d, 04, 04b, 04c, 06, 06b, 06c, 07]
+- [07] **Nailing the 5 Scions' motivation ("subtly right, ultimately wrong") & whether they still transform:**
+  - Everything comes down to what the 5 Scions' motivation was: looking for a Thanos-style
+    motivation with a followable thread of logic (**subtly right, ultimately wrong**), testing
+    why living in a famine-ridden decaying world would still make sense to them, and weighing
+    whether they kept transforming vs. Death taking their ability to rewrite their own
+    signatures because they use life force siphoned from other people.
 - [06c] **Checking remaining tensions in the updated story structure & myths:**
   - *Myths vs. the 5 Scions' powers:* you want twisted myths of lost abilities (fluid
     single-person shifting remembered as named squads/units; actual dragons remembered as
@@ -292,11 +298,16 @@
   [06b]:** maybe visible vitality / faster healing isn't something that happens for regular
   transformers, only something people always thought *should* have been possible — so only
   the Greats can do it, or maybe it's a specific talent ("not so sure").
-- **Floated [30], then ruled out for normal transformers [06]:** life conduction opening
-  the possibility of healing wounds and immortality [30] → **Decided [06]:** even though you
-  can grasp life force and be healthy, **you cannot extend your own life force or live
-  forever as a transformer**; you still die at a relatively normal age (only Death's bargain
-  grants infinite life).
+- **Floated [30], then ruled out for normal transformers [06], alternative floated [07]:**
+  life conduction opening the possibility of healing wounds and immortality [30] → **Decided
+  [06]:** even though you can grasp life force and be healthy, **you cannot extend your own
+  life force or live forever as a transformer**; you still die at a relatively normal age
+  (only Death's bargain grants infinite life). *(Alternative floated [07]: maybe life force
+  could be used to extend life all along, and it was simply forbidden, so the 5 overthrew
+  everyone else to use it for themselves.)*
+- **Floated / questioned [07] (sustaining through famine):** could life force be used to
+  sustain people during famine — e.g., not getting hungry, or still feeling hungry while not
+  getting sick?
 - **Floated [30]:** shielding, like Wheel of Time mechanics.
 - **Floated [30]:** a store of life essence (basically a *ter'angreal*) that transformers
   can use / harness for inventions and wondrous things like flying on their own or farming
@@ -667,11 +678,15 @@
     "dragons" ("dragon-like furnaces").
   - *Other myth topics noted to explore [06c]:* myths of Death; myths of old knowledge about
     fluid dexterity and how the world worked with great animals.
-  - **Major tension spotted [06c]:** if the 5 living Scions/Greats can still openly
-    transform into dragons and fluidly shift, why would anyone think dragons or fluid
+  - **Major tension spotted [06c], revisited [07]:** if the 5 living Scions/Greats can still
+    openly transform into dragons and fluidly shift, why would anyone think dragons or fluid
     shifting are myths? *Floated fix & counter-tension [06c]:* maybe in return the Greats
     gave up/lost their own transformations as proof of their purity ("removed it and lost
     it") — *immediate question (cut off):* why would they give up the ability to fly?
+    *Revisited [07]:* feels hard to believe they would ever voluntarily stop transforming —
+    leaning that they *would* keep transforming, **unless** Death took the ability from them
+    because using life force siphoned from other people meant they couldn't write their own
+    signature and transform anymore ("Not sure").
 - **Question you raised [29c]:** what are other interesting myths about lost abilities?
 - **Question you raised [29]:** how might the knowledge be corrupted or passed down?
 
@@ -695,13 +710,42 @@
   and leashes today's transformers, perhaps to harness their energy.
 - **Floated [29c]:** the villain's hand isn't a single person but a collection of people
   turned for power. Your note: there still needs to be some battle.
-- **Decided [29c]:** you want a villain who isn't a mindless force, one who observes
-  something astute about the world. "Ultimately stories are about the villains... the
-  heroes are just responding to the villain the whole time."
-- **Questions you raised [29c, 30]:**
+- **Decided [29c, sharpened 07]:** you want a villain who isn't a mindless force, one who
+  observes something astute about the world ("Ultimately stories are about the villains...
+  the heroes are just responding to the villain the whole time" [29c]) — specifically a
+  motivation that is **"subtly right, ultimately wrong"** [07], like Thanos: clearly evil,
+  yet following a thread of logic you can follow and understand.
+- **Floated [07] (candidate motivations for the 5 Scions, with your own reactions):**
+  - *Eco-terrorist spin:* seeing humanity/transformers enslaving nature and draining the
+    world's life force for human benefit at everything else's expense (dragons clearing land
+    and killing other animals while purporting to be good for humanity) — *your critique:*
+    "not really that interesting."
+  - *Forbidden life-extension:* life force could be used to extend life all along, and it was
+    forbidden, so they overthrew everyone else to use it for themselves.
+  - *Prioritizing humans over harmony:* the old powers sought harmony with the world, while
+    the Scions asked why they couldn't live forever and prioritize humans over everything
+    else, sacrificing the world in doing so — *your tension check:* once food stopped growing
+    and weather/famine worsened, surely they would realize after a point that it's no fun
+    living in a famine-ridden world (wondering if life force can keep people from getting
+    sick even when hungry).
+  - *Transformer pride over ordinary people:* seeing transformers become prideful over
+    non-transformers (paired with needing them to still be somewhat evil, Thanos-style).
+  - *Unnatural longevity / needing sickness:* thinking people were living unnaturally long
+    lives in an unnatural world that needed sickness — *your critique:* "doesn't seem that
+    interesting."
+  - *Knowledge-hungry experimenters:* uncaring about others and knowledge-hungry above all
+    else — wanting to experiment with life force to unlock its true powers, with Death giving
+    them eternal life and freedom to experiment (*your reaction:* "That could be interesting
+    actually").
+- **Questions you raised [29c, 30, 07]:**
   - Why would the emperor follow death? Could death make him stronger somehow? [29c]
   - If the key to the power is harmony, what might the villains *not* do well given their
     understanding of life as something to be exploited and used? [30]
+  - What motivation is subtly right, ultimately wrong? [07]
+  - What kind of conflict naturally arises with transformers when different levels of power
+    transform into different animals — what does that really mean? [07]
+  - Beyond food and weather, what else do people rely on the world for, and why would the
+    Scions want to live in a famine-ridden world? [07]
 
 ## The hunted and the captured
 - **Decided [29]:** the emperor has transformers hunted and does something to them.

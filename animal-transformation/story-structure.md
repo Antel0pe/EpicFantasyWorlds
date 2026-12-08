@@ -1,6 +1,6 @@
 # Animal Transformation — Base Story Structure
 
-> Cleaned-up organization of your 2026-12-05–12-06 story and world brainstorms (nothing new added; floated pieces labeled and open tensions left open).
+> Cleaned-up organization of your 2026-12-05–12-07 story and world brainstorms (nothing new added; floated pieces labeled and open tensions left open).
 
 ---
 
@@ -72,9 +72,9 @@
 ---
 
 ## 7. Remaining Gaps & Tensions to Figure Out
-1. **The 5 Scions' powers vs. the myths (where you cut off):** If the 5 living Greats can openly transform into dragons and fluidly shift, dragons ("furnaces") and fluid shifting ("squads") wouldn't be myths. You floated them giving up/losing transformation as proof of purity — **tension:** why would they give up the ability to fly, and how does Act 3's fight against the 5 Scions work if they don't transform?
+1. **The 5 Scions' powers vs. the myths:** If the 5 living Greats can openly transform into dragons and fluidly shift, dragons ("furnaces") and fluid shifting ("squads") wouldn't be myths. On 2026-12-06 you floated them giving up transformation as proof of purity; on **2026-12-07** you doubted they would ever voluntarily stop transforming — leaning that they *would* keep transforming, **unless** Death took the ability from them because using life force siphoned from other people prevents them from rewriting their own signature (**tension:** how do Act 3's equal-level fights work if they can't transform, or how do the myths survive if they still can?).
 2. **Unifying the panic rules + Act 1's bluejay:** How do **flickering back to human** (normal alignment loss), **crystallized beast lock**, and **rebounding human-animal oscillation** fit into one simple rule? Also, in Act 1, why isn't the protagonist's first naive bluejay shift sickly/skin-and-bones before he learns the underground's concentration technique?
 3. **Top-tier Act 3 combat limiter:** Once two masters (like the protagonist and an opponent who both have clean life force and fluid dexterity) clash, what combat rule or weakness creates openings and prevents a solved optimal-animal meta?
 4. **How the Breaking started & how the 5 looked innocent:** What drew the ~45 Greats out to fight Death before the world was fading, and if the 5 fought *against* them alongside Death, how did the 5 emerge looking like blameless saviors to the public?
 5. **Detection & passive vitality:** How do the underground and the Greats' hunters each find a newly awakened transformer in the woods, and did you want to lock in that visible vitality/fast healing belongs *only* to the 5 Greats (or a rare talent) so ordinary transformers can hide?
-6. **The Scions' astute observation:** Does *"we touch life itself yet still die—why shouldn't the greatest endure?"* already fulfill your goal of villains who observe something astute about the world, or is there more to their philosophy?
+6. **The Scions' "subtly right, ultimately wrong" motivation (2026-12-07 focus):** You sharpened the bar to a Thanos-style logic you can follow that is clearly evil in practice, and questioned why the 5 would want to live in a famine-ridden world (wondering if life force can sustain people from sickness during famine). Active floats on the table: **knowledge-hungry experimenters** unlocking life force's true powers via Death's gift of eternal time (*"could be interesting"*), **forbidden life-extension**, **prioritizing humans over world-harmony**, or reacting to **transformer pride over ordinary people** (with eco-terrorism and pro-sickness floats set aside as less interesting).
